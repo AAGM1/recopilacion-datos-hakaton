@@ -1,0 +1,8 @@
+<PAMDataset>
+  <Metadata domain="ESRI">
+    <MDI key="PyramidResamplingType">NEAREST</MDI>
+  </Metadata>
+  <PAMRasterBand band="1">
+    <NoDataValue le_hex_equiv="0000000000009E47">9.96920996838687E+036</NoDataValue>
+  </PAMRasterBand>
+</PAMDataset>

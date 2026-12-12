@@ -1,0 +1,21 @@
+<PAMDataset>
+  <PAMRasterBand band="1">
+    <Description>2017Tmed</Description>
+    <Histograms>
+      <HistItem>
+        <HistMin>9.232999801635742</HistMin>
+        <HistMax>29.3799991607666</HistMax>
+        <BucketCount>256</BucketCount>
+        <IncludeOutOfRange>1</IncludeOutOfRange>
+        <Approximate>0</Approximate>
+        <HistCounts>1|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|1|0|0|1|0|0|0|0|1|0|0|0|0|1|0|0|0|0|0|0|0|0|0|1|0|1|0|0|0|0|2|0|0|2|0|2|1|0|1|1|1|1|0|0|0|0|0|1|5|3|0|2|1|0|1|2|1|1|2|0|2|0|1|3|4|1|1|3|1|3|4|5|1|5|1|2|1|3|2|5|4|5|3|3|4|3|5|3|8|6|3|6|9|7|6|6|5|6|4|8|7|6|10|7|9|5|3|8|6|7|8|5|10|5|4|8|7|3|13|6|8|8|8|8|9|2|7|6|5|9|12|7|5|3|4|9|7|7|2|6|7|8|11|8|6|12|9|7|6|9|7|4|9|5|8|4|9|3|5|6|10|6|6|5|6|11|6|8|8|8|5|8|5|7|11|8|9|11|10|8|9|6|10|4|4|9|12|24|5|7|4|9|10|11|7|8|10|3|5|6|7|5|8|12|7|9|7|4|6|10|3|5|3|5|0|3|6|1|1|2|3|1|1|1|2|3|1|0|1|1|0|0|1</HistCounts>
+      </HistItem>
+    </Histograms>
+    <Metadata>
+      <MDI key="STATISTICS_MINIMUM">9.2329998016357</MDI>
+      <MDI key="STATISTICS_MAXIMUM">29.379999160767</MDI>
+      <MDI key="STATISTICS_MEAN">22.475402266619</MDI>
+      <MDI key="STATISTICS_STDDEV">3.6002185853536</MDI>
+    </Metadata>
+  </PAMRasterBand>
+</PAMDataset>

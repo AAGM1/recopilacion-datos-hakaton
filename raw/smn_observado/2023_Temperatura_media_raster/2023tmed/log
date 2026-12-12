@@ -1,0 +1,1 @@
+202401181125   0     0     0mlopezq C:\Datos_Abiertos\2023_Datos_Abiertos\Temperatura_media_arcgis\2023tmed = SELECTMASK(C:\Indices\Nueva carpeta\TAVG_Anual.tif, C:\Users\mlopezq\AppData\Local\Temp\t_t1611)

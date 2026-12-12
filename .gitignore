@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+*.zip
+*.rar
+*.kmz
+*credentials*.csv
+*accessKeys*.csv
