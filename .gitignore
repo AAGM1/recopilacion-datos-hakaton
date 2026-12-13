@@ -226,3 +226,4 @@ __marimo__/
 *.kmz
 *credentials*.csv
 *accessKeys*.csv
+demo/
