@@ -1,0 +1,310 @@
+<?xml version = "1.0" encoding = "ISO-8859-1"?>
+<Metadata>
+<MD_DataIdentification>
+<title>Conjunto de Datos de Perfiles de Suelos, Escala 1:250 000 Serie II (Continuo Nacional)</title>
+<purpose>Contar con una base de datos estructurada de cubrimiento nacional del recurso suelo, para proporcionar a los diferentes usuarios información actualizada y oportuna de las principales características morfológicas, físicas y químicas del suelo, así como la presencia de limitantes para su uso y manejo de los diferentes grupos de suelo que existen en el país. Esta información  sirve de apoyo en programas académicos, protección ambiental, evaluación de tierras, así como las actividades concernientes orientadas en el aprovechamiento y conservación de los recursos naturales, en el contexto del desarrollo sustentable del país. Este producto coadyuva en el desarrollo de proyectos de gran visión de cobertura nacional o regional en diversos campos en los que la información sobre la ubicación y distribución de los fenómenos geográficos es esencial.</purpose>
+<abstract>El Conjunto de Datos Perfiles de Suelo, Escala 1:250 000 Serie II (Continuo Nacional) contiene información ambiental, morfológica de 4418 perfiles, datos físicos y químicos practicados a  14349 muestras de suelo y 1901 fotografías. De los diferentes grupos suelos que existen en el territorio mexicano, utilizando para su clasificación el Sistema Internacional Base Referencial Mundial del Recurso Suelo (por sus siglas en inglés  World Reference Base for Soil Resources WRB), reporte número 84, publicado por la Sociedad Internacional de las Ciencias del Suelo (SICS), Centro Internacional de Referencia e Información de Suelos (ISRIC) y la Organización de las Naciones Unidas para la Agricultura y la Alimentación (FAO) en Roma Italia en el año de 1999,  adaptado por el Instituto Nacional de Estadística y Geografía, para las condiciones de ambientales de México. El Continuo Nacional de Datos muestra la distribución espacial de los suelos que ocurren en el nuestro territorio. La información geográfica digital contiene datos estructurados y codificados de acuerdo con el Diccionario de Datos Edafológico Escala 1:250 000 Serie II.</abstract>
+<MD_DataIdentification_language>ES - Español.</MD_DataIdentification_language>
+<topicCategory>
+<principalTopic>  5. Medio ambiente: Recursos medio ambientales, protección y conservación. </principalTopic>
+<groupCategory>1. Grupo de datos de recursos naturales y clima: Subdivisión de la Infraestructura de Datos Espaciales de México que representan espacialmente la distribución y naturaleza de los recursos naturales que existen en el territorio nacional, así como la configuración de sus diversos climas. A través de ellos puede obtenerse información del estado, presión y respuesta de la interacción humana con su medio ambiente.</groupCategory>
+</topicCategory>
+<keyword>Base Referencial Mundial del Recurso Suelo</keyword>
+<type>5. Tema: La palabra clave que identifica un tema o materia particular</type>
+<keyword>Calificador</keyword>
+<type>5. Tema: La palabra clave que identifica un tema o materia particular.</type>
+<thesaurusName>Ninguno</thesaurusName>
+<edition>1a.</edition>
+<presentationForm>  5. Mapa digital: Mapa representado en formato raster o vector.</presentationForm>
+<CI_OnlineResource>
+<CI_OnlineResource_linkage>http://www.inegi.org.mx/</CI_OnlineResource_linkage>
+<CI_OnlineResource_description>    </CI_OnlineResource_description>
+</CI_OnlineResource>
+<maintenanceAndUpdateFrequency>  8. Irregular: Los datos se actualizan en intervalos desiguales en duración. </maintenanceAndUpdateFrequency>
+<MD_DataIdentification_characterSet>  6. 8859parte1: ISO/IEC 8859-1, Tecnologías de la Información - Conjuntos de caracteres gráficos codificados de 8-bit por byte - Parte 1: Alfabeto Latino No.1.</MD_DataIdentification_characterSet>
+<graphfilename>Conjunto de Datos de Perfiles de Suelo </graphfilename>
+<specuse>Este producto ha sido utilizado como parte de la elaboración de índice de permeabilidad del suelo para el proyecto de Cuencas Hidrográficas y en la cartografía de Uso Potencial de Suelo.</specuse>
+</MD_DataIdentification>
+<CI_Date>
+<Dates_Events>
+<date>2013-02-10</date>
+<dateType>2. Publicación: Indicador de la fecha que especifica cuando el recurso fue publicado.</dateType>
+</Dates_Events>
+<Ad_Date>
+<date_creation></date_creation>
+<date_begin></date_begin>
+<date_end></date_end>
+<inpname></inpname>
+</Ad_Date>
+</CI_Date>
+<CI_ResponsibleParty>
+<CI_ResponsibleParty_individualName>Rocio Hernández Reyes.</CI_ResponsibleParty_individualName>
+<CI_ResponsibleParty_organisationName>Instituto Nacional de Estadística y Geografía - INEGI.</CI_ResponsibleParty_organisationName>
+<CI_ResponsibleParty_positionName>Encargada del Departamento de Atención a Usuarios y Comercialización.</CI_ResponsibleParty_positionName>
+<CI_ResponsibleParty_voice>(449)9105300 Ext. 1406, 1407 y 1408. Lada 01 800 111 46 34.</CI_ResponsibleParty_voice>
+<CI_ResponsibleParty_facsimile></CI_ResponsibleParty_facsimile>
+<CI_ResponsibleParty_deliveryPoint>Av. Héroe de Nacozari Sur Núm. 2301. Fracc. Jardines del Parque.</CI_ResponsibleParty_deliveryPoint>
+<CI_ResponsibleParty_city>Aguascalientes.</CI_ResponsibleParty_city>
+<CI_ResponsibleParty_administrativeArea>Aguascalientes.</CI_ResponsibleParty_administrativeArea>
+<CI_ResponsibleParty_postalCode>20276.</CI_ResponsibleParty_postalCode>
+<CI_ResponsibleParty_country>México.</CI_ResponsibleParty_country>
+<CI_ResponsibleParty_electronicMailAddress>atencion.usuarios@inegi.org.mx</CI_ResponsibleParty_electronicMailAddress>
+<CI_ResponsibleParty_linkage>http://www.inegi.org.mx/</CI_ResponsibleParty_linkage>
+<CI_ResponsibleParty_role>  5. Distribuidor: Parte que distribuye el recurso.</CI_ResponsibleParty_role>
+</CI_ResponsibleParty>
+<geographicElement>
+<EX_GeographicBoundingBox>
+<westBoundLongitude>-120.00</westBoundLongitude>
+<eastBoundLongitude>-84.00</eastBoundLongitude>
+<southBoundLatitude>12.00</southBoundLatitude>
+<northBoundLatitude>36.00</northBoundLatitude>
+</EX_GeographicBoundingBox>
+<spatialRepresentationType>1. Vector: Los datos vectoriales se utilizan para representar datos espaciales.</spatialRepresentationType>
+</geographicElement>
+<MD_ReferenceSystem>
+<ReferenceHorizontalSystem>
+<geograph>
+<latres></latres>
+<longres></longres>
+<geogunit></geogunit>
+</geograph>
+<planar>
+<mapprojn>
+<lambertc>
+<lambertc_stdparll>17.5</lambertc_stdparll>
+<lambertc_stdparll>29.5</lambertc_stdparll>
+<lambertc_longcm>-102.00000</lambertc_longcm>
+<lambertc_latprjo>12.000000</lambertc_latprjo>
+<lambertc_feast>2500000.00</lambertc_feast>
+<lambertc_fnorth>0.0</lambertc_fnorth>
+</lambertc>
+<mercatort>
+<mercatort_sfctrmer> </mercatort_sfctrmer>
+<mercatort_longcm> </mercatort_longcm>
+<mercatort_latprjo> </mercatort_latprjo>
+<mercatort_feast> </mercatort_feast>
+<mercatort_fnorth> </mercatort_fnorth>
+</mercatort>
+<mercator>
+<mercator_stdparll> </mercator_stdparll>
+<mercator_sfec> </mercator_sfec>
+<mercator_longcm> </mercator_longcm>
+<mercator_feast> </mercator_feast>
+<mercator_fnorth> </mercator_fnorth>
+</mercator>
+<tme>
+<tme_sfctrmer> </tme_sfctrmer>
+<tme_longcm> </tme_longcm>
+<tme_latprjo> </tme_latprjo>
+<tme_feast> </tme_feast>
+<tme_fnorth> </tme_fnorth>
+</tme>
+<anoth_proj_def>
+</anoth_proj_def>
+</mapprojn>
+<gridcoordinatessystem>
+<utm>
+<utm_zone></utm_zone>
+<utm_sfctrmer></utm_sfctrmer>
+<utm_longcm></utm_longcm>
+<utm_latprjo></utm_latprjo>
+<utm_feast></utm_feast>
+<utm_fnorth></utm_fnorth>
+</utm>
+</gridcoordinatessystem>
+<local_planar>
+<local_planar_desc></local_planar_desc>
+<local_planar_geo_inf></local_planar_geo_inf>
+</local_planar>
+<planci>
+<plance>Líneas y columnas.</plance>
+<coord_repres>
+<absres>1.0</absres>
+<ordres>1.0</ordres>
+</coord_repres>
+<distance_and_bearing_repres>
+<distance_res></distance_res>
+<bearing_res></bearing_res>
+<bearing_uni></bearing_uni>
+<ref_bearing_dir></ref_bearing_dir>
+<ref_bearing_mer></ref_bearing_mer>
+</distance_and_bearing_repres>
+<plandu>Metros.</plandu>
+</planci>
+</planar>
+<local_coordinates>
+<local_desc></local_desc>
+<local_geo_inf></local_geo_inf>
+</local_coordinates>
+<geodetic>
+<horizdn>ITRF92 época 1988.0.</horizdn>
+<ellips>Sistema Geodésico de Referencia de 1980 (GRS80).</ellips>
+<semiaxis>6378206.4</semiaxis>
+<denflat>294.9786982</denflat>
+</geodetic>
+</ReferenceHorizontalSystem>
+<ReferenceVerticalSystem>
+<altsys>
+<altdatum></altdatum>
+<altres></altres>
+<altunits></altunits>
+<altenc> </altenc>
+</altsys>
+<depthsys>
+<depthdn></depthdn>
+<depthres></depthres>
+<depthdu></depthdu>
+<depthem> </depthem>
+</depthsys>
+</ReferenceVerticalSystem>
+</MD_ReferenceSystem>
+<DQ_DataQuality>
+<DQ_Scope>
+<level>  1. Atributo: Información aplicada al valor de atributo.</level>
+</DQ_Scope>
+<report>
+<DQ_Completeness>
+<DQ_Completeness_evalqualsubname>
+<DQ_Completeness_nameOfMeasure></DQ_Completeness_nameOfMeasure>
+<DQ_Completeness_measureDescription></DQ_Completeness_measureDescription>
+<DQ_Completeness_result>
+<DQ_Completeness_DQ_QuantitativeResult>
+<DQ_Completeness_valueUnit></DQ_Completeness_valueUnit>
+<DQ_Completeness_value></DQ_Completeness_value></DQ_Completeness_DQ_QuantitativeResult>
+</DQ_Completeness_result>
+</DQ_Completeness_evalqualsubname>
+</DQ_Completeness>
+<DQ_LogicConsistency>
+<DQ_LogicConsistency_evalqualsubname>
+<DQ_LogicConsistency_nameOfMeasure></DQ_LogicConsistency_nameOfMeasure>
+<DQ_LogicConsistency_measureDescription></DQ_LogicConsistency_measureDescription>
+<DQ_LogicConsistency_result>
+<DQ_LogicConsistency_DQ_QuantitativeResult>
+<DQ_LogicConsistency_valueUnit></DQ_LogicConsistency_valueUnit>
+<DQ_LogicConsistency_value></DQ_LogicConsistency_value></DQ_LogicConsistency_DQ_QuantitativeResult>
+</DQ_LogicConsistency_result>
+</DQ_LogicConsistency_evalqualsubname>
+</DQ_LogicConsistency>
+<PositionalAccuracy>
+<PositionalAccuracy_evalqualsubname>
+<PositionalAccuracy_nameOfMeasure></PositionalAccuracy_nameOfMeasure>
+<PositionalAccuracy_measureDescription></PositionalAccuracy_measureDescription>
+<PositionalAccuracy_result>
+<PositionalAccuracy_DQ_QuantitativeResult>
+<PositionalAccuracy_valueUnit></PositionalAccuracy_valueUnit>
+<PositionalAccuracy_value></PositionalAccuracy_value></PositionalAccuracy_DQ_QuantitativeResult>
+</PositionalAccuracy_result>
+</PositionalAccuracy_evalqualsubname>
+</PositionalAccuracy>
+<TemporalAccuracy>
+<TemporalAccuracy_evalqualsubname>
+<TemporalAccuracy_nameOfMeasure></TemporalAccuracy_nameOfMeasure>
+<TemporalAccuracy_measureDescription></TemporalAccuracy_measureDescription>
+<TemporalAccuracy_result>
+<TemporalAccuracy_DQ_QuantitativeResult>
+<TemporalAccuracy_valueUnit></TemporalAccuracy_valueUnit>
+<TemporalAccuracy_value></TemporalAccuracy_value></TemporalAccuracy_DQ_QuantitativeResult>
+</TemporalAccuracy_result>
+</TemporalAccuracy_evalqualsubname>
+</TemporalAccuracy>
+<ThematicAccuracy>
+<ThematicAccuracy_evalqualsubname>
+<ThematicAccuracy_nameOfMeasure></ThematicAccuracy_nameOfMeasure>
+<ThematicAccuracy_measureDescription></ThematicAccuracy_measureDescription>
+<ThematicAccuracy_result>
+<ThematicAccuracy_DQ_QuantitativeResult>
+<ThematicAccuracy_valueUnit></ThematicAccuracy_valueUnit>
+<ThematicAccuracy_value></ThematicAccuracy_value></ThematicAccuracy_DQ_QuantitativeResult>
+</ThematicAccuracy_result>
+</ThematicAccuracy_evalqualsubname>
+</ThematicAccuracy>
+</report>
+<LI_Lineage>
+<statement>
+1.- Validación geométrica de los conjuntos de datos edafológicos con el análisis  de la información obtenida de la
+identificación e interpretación de entidades en espaciomapas digitales, verificando la congruencia espacial de los
+polígonos. En esta etapa la información es comparada y complementada mediante la sobreposición raster vs vector y
+vector vs vector del sistema de información edafológico (SIE), a la misma escala y Datum de referencia.
+2.- Segunda etapa se validan los resultados de análisis de laboratorio contra la información de campo verificando la
+consistencia entre ambas informaciones, considerando los aspectos geomorfológicos, físicos, químicos y los atributos
+asignados.
+3.- Posteriormente se valida que las unidades edafológicas estén relacionadas acorde a la información de  atributos
+de los datos de campo y resultados de laboratorio.
+4.- Finalmente se efectúa un proceso de unión de conjuntos de datos para formar un continuo cartográfico nacional
+digital, durante este proceso se verifica la homogeneidad geográfica de la información, corroborando la
+compatibilidad de las diferentes cubiertas de información (base topográfica, cubierta de polígonos, información
+puntual, etc.), así como el cambio de proyección de Universal Transversa de Mercator a Cónica Conforme de Lambert,
+sistemas de coordenadas y la recopilación de la información bibliográfica respectiva.
+</statement>
+<LI_ProcessStep>
+<LI_ProcessStep_description>1.- Área Central proporcionó los insumos necesarios para realizar la actividad (a nivel nacional).
+2.- Direcciones Regionales y Coordinaciones Estatales, serán las responsables de la actualización de los conjuntos de datos asignados con base al programa de trabajo establecido, apegándose a la metodología vigente.
+3.- Integración del Sistema de Información Edafológica.- Actividad que consiste en transferir, la información del conjunto de datos al ambiente de trabajo.
+4.- Reclasificación de perfiles de suelos a escala 1: 250 000 Serie I, 1: 000 000  y 1: 50 000.
+5.- Verificación de Campo.- Actividad en la que se describen perfiles de suelos representativos, se colectan muestras de suelo y se corroboran  los límites de las unidades edafológicas. 
+6.- Análisis de laboratorio de muestras de suelo.
+7.- Clave Definitiva de Perfiles de Suelos.- Validar la consistencia lógica entre las unidades edafológicas y los perfiles de suelos. Para elaborar la tabla definitiva de atributos de los puntos del conjunto de datos y selección de fotografías representativas del perfil.
+8.- Generar Metadatos.- Los metadatos de datos espaciales edafológicos contienen una descripción de los datos de acuerdo al estándar de la Norma Técnica para la Elaboración de Metadatos Geográficos (NTM). 
+9.- Validación del Conjunto de Datos Edafológico.- Etapa en que el supervisor de suelos,  hace  una revisión  del conjunto de datos antes de su envío a área central. 
+10.- Área central realizará el control de calidad final al producto y enviará la información para       su incorporación al Sistema Nacional de Información Geográfica.
+
+- Fecha de Actualización Digital: 2002-2010.
+
+- Responsable de Actualización Digital: INEGI.
+
+- Métodos de Actualización Digital: Integración de Conjuntos de Datos Escala 1: 250 000.
+
+- Imágenes de Satélite en la Actualización Digital: Espaciomapas de Landsat, Sensor Thematic
+Mapper(TM), año 1993-1994, Combinación de Bandas 2, 3, 4, 5, 7; Resolución Espacial 30 metros. 
+
+- Normas para la captura de datos SITED: versión 1.0, diciembre de 1999.
+Perfiles de suelos: 4,418.
+Datosde muestras de suelos: 14,349.
+Fotografías: 1,901.
+
+
+</LI_ProcessStep_description>
+</LI_ProcessStep>
+<LI_Source>
+<LI_Source_description>
+  </LI_Source_description>
+</LI_Source>
+</LI_Lineage>
+</DQ_DataQuality>
+<Attributes>
+<schemaAscii>Los rasgos geográficos representados se definen como entidades con un componente de representación geométrica y un componente con atributos que los describen. Se le asocia un nombre con el fin de distinguirla de otras entidades (ejemplos, unidad edafológica, punto de verificación, cuerpo de agua, localidad). Las entidades están descritas en los Diccionarios de Datos, de acuerdo con el tema y la escala.</schemaAscii>
+<entity_detail>El Diccionario de Datos Edafológico escala 1:250 000 Serie II (versión 1.0, julio de 2007), contiene una descripción completa de las entidades y atributos representados http://mapserver.inegi.gob.mx/geografia/espanol/normatividad/diccio/eda_250.pdf. Base de Datos Geográficos de la Dirección General de Geografía del Instituto Nacional de Estadística y Geografía - INEGI. También está disponible el Diccionario de Datos Alfanuméricos de Edafología  para escala 1:250 000 http://mapserver.inegi.gob.mx/geografia/espanol/normatividad/diccio/edaf_alf.pdf. Base de Datos Geográficos de la Dirección General de Geografía y Medio Ambiente del Instituto Nacional de Estadística y Geografía - INEGI.</entity_detail>
+</Attributes>
+<MD_Distribution>
+<accessConstraints>8. Acceso con costo al público a través de los centros de venta del Instituto Nacional de Estadística, Geografía e Informática - INEGI.</accessConstraints>
+<useConstraints>3. Pendiente de patentar: Invención en espera de una patente.</useConstraints>
+<otherConstraints>El Instituto Nacional de Estadística, Geografía e
+Informática - INEGI no se hace responsable por el uso que
+usted le de a los datos.</otherConstraints>
+<MD_Format>
+<name>     </name>
+<version>   </version>
+</MD_Format>
+</MD_Distribution>
+<Inf_Metadata>
+<metadataStandardName>ISO 19115 Información Geográfica - Metadatos (Norma Técnica para Metadatos).</metadataStandardName>
+<metadataStandardVersion>2003 (1.0).</metadataStandardVersion>
+<Inf_Metadata_language>ES - Español.</Inf_Metadata_language>
+<CI_ResponsibleParty>
+<Inf_Metadata_CI_ResponsibleParty_individualName>Lic. Rafael Arrioja Urzúa.</Inf_Metadata_CI_ResponsibleParty_individualName>
+<Inf_Metadata_CI_ResponsibleParty_organisationName>Instituto Nacional de Estadística y Geografía - INEGI.</Inf_Metadata_CI_ResponsibleParty_organisationName>
+<Inf_Metadata_CI_ResponsibleParty_positionName>Jefe del Departamento de Administración de Metadatos.</Inf_Metadata_CI_ResponsibleParty_positionName>
+<Inf_Metadata_CI_ResponsibleParty_voice>(449)9105300 Ext. 1750 y 5631.</Inf_Metadata_CI_ResponsibleParty_voice>
+<Inf_Metadata_CI_ResponsibleParty_facsimile>(449)4424145.</Inf_Metadata_CI_ResponsibleParty_facsimile>
+<Inf_Metadata_CI_ResponsibleParty_deliveryPoint>Av. Héroe de Nacozari Sur Núm. 2301. Fracc. Jardines del Parque.</Inf_Metadata_CI_ResponsibleParty_deliveryPoint>
+<Inf_Metadata_CI_ResponsibleParty_city>Aguascalientes.</Inf_Metadata_CI_ResponsibleParty_city>
+<Inf_Metadata_CI_ResponsibleParty_administrativeArea>Aguascalientes.</Inf_Metadata_CI_ResponsibleParty_administrativeArea>
+<Inf_Metadata_CI_ResponsibleParty_postalCode>20276</Inf_Metadata_CI_ResponsibleParty_postalCode>
+<Inf_Metadata_CI_ResponsibleParty_country>México</Inf_Metadata_CI_ResponsibleParty_country>
+<Inf_Metadata_CI_ResponsibleParty_electronicMailAddress>rafael.arrioja@inegi.org.mx</Inf_Metadata_CI_ResponsibleParty_electronicMailAddress>
+<Inf_Metadata_CI_ResponsibleParty_role>  7. Punto de contacto: Parte que puede ser contactada para informarse sobre el recurso o adquisición del mismo.</Inf_Metadata_CI_ResponsibleParty_role>
+</CI_ResponsibleParty>
+<dateStamp>2013-02-10</dateStamp>
+<Inf_Metadata_characterSet>  6. 8859parte1: ISO/IEC 8859-1, Tecnologías de la Información - Conjuntos de caracteres gráficos codificados de 8-bit por byte - Parte 1: Alfabeto Latino No.1.</Inf_Metadata_characterSet>
+</Inf_Metadata>
+</Metadata>
