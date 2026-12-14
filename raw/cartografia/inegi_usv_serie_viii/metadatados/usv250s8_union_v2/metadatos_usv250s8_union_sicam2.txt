@@ -1,0 +1,488 @@
+Conjunto De Datos Vectoriales De Uso Del Suelo y Vegetación Escala 1:250 000, SERIE VIII. Capa Unión.
+SECCIÓN 1. Identificación (O).
+ 	 1.1 Título (O): Conjunto De Datos Vectoriales De Uso Del Suelo y Vegetación Escala 1:250 000, SERIE VIII. Capa Unión.
+ 	 1.2 Propósito (O): Proporcionar información geográfica actualizada y comparable sobre la ubicación, distribución y extensión de los tipos de vegetación y los usos del suelo en México, para identificar y analizar sus cambios a lo largo del tiempo y apoyar la investigación, la planeación territorial, el manejo sustentable de los recursos naturales, la conservación de la biodiversidad y la formulación de políticas públicas.
+ 	 1.3 Descripción (O): El Conjunto de Datos Vectoriales de Uso del Suelo y Vegetación, Serie VIII, escala 1:250 000, contiene información sobre la ubicación, distribución y extensión de los tipos de vegetación y de los usos agrícolas del suelo en el territorio nacional. También muestra el grado de conservación de la vegetación e identifica la condición primaria o secundaria, y en su caso la etapa secundaria en la que se encuentra.
+ 	La información se generó mediante la aplicación de interpretación sobre imágenes satelitales Landsat 8 y 9 (geomedianas generadas a partir de composición de escenas del periodo 2023) y generalización cartográfica, con apoyo de datos recabados en recorridos de verificación de campo.
+ 	La información se produce en formato vectorial y cada elemento espacial está codificado conforme a las claves de interpretación listadas en el Diccionario de Datos de Uso del Suelo y Vegetación 2026, escala 1:250 000.
+ 	El conjunto de datos incluye información sobre:
+ 	•Comunidades vegetales: tipos de vegetación organizados conforme al sistema de clasificación del INEGI.
+ 	•Condición de la vegetación: identifica si la vegetación conserva su condición primaria o presenta vegetación secundaria derivada de algún grado de alteración.
+ 	•Variantes de las comunidades vegetales: diferencia las comunidades de acuerdo con sus condiciones ecológicas, composición de especies y características visibles.
+ 	•Sistemas agrícolas: clasifica la agricultura según la disponibilidad de agua y la duración del ciclo de los cultivos.
+ 	 1.4 Escala (C): 
+ 	 1.5 Idioma (O, repetible):  ES - Español.
+ 	 1.6 Categoría del tema (O, repetible). 
+ 		 1.6.1 Tema principal (O, repetible):  12. Medio ambiente: Recursos medio ambientales, protección y conservación.
+ 		 1.6.2 Grupo de datos (O, repetible):  5. Grupo de datos de recursos naturales y clima: Representan geoespacialmente la distribución y características de los recursos naturales que existen en el territorio nacional (incluida la Zona Económica Exclusiva), así como la configuración de sus diversos climas. A través de ellos puede obtenerse información del estado, presión y respuesta de la interacción humana con su medio ambiente.
+ 	 1.7 Palabra clave (O, repetible): Cobertura Vegetal.
+ 	 1.8 Tipo (Opc, repetible): 5. Tema: La palabra clave que identifica un tema o materia particular.
+ 	 1.7 Palabra clave (O, repetible): México.
+ 	 1.8 Tipo (Opc, repetible): 2. Lugar: La palabra clave identifica un lugar o ubicación cubierto por el conjunto de datos espaciales o producto.
+ 	 1.7 Palabra clave (O, repetible): Ecosistemas vegetales.
+ 	 1.8 Tipo (Opc, repetible): 5. Tema: La palabra clave que identifica un tema o materia particular.
+ 	 1.7 Palabra clave (O, repetible): Recursos naturales.
+ 	 1.8 Tipo (Opc, repetible): 5. Tema: La palabra clave que identifica un tema o materia particular.
+ 	 1.7 Palabra clave (O, repetible): Cambio de cobertura.
+ 	 1.8 Tipo (Opc, repetible): 5. Tema: La palabra clave que identifica un tema o materia particular.
+ 	 1.7 Palabra clave (O, repetible): Biodiversidad.
+ 	 1.8 Tipo (Opc, repetible): 5. Tema: La palabra clave que identifica un tema o materia particular.
+ 	 1.7 Palabra clave (O, repetible): Información geoespacial
+ 	 1.8 Tipo (Opc, repetible): 5. Tema: La palabra clave que identifica un tema o materia particular.
+ 	
+ 	 1.9 Nombre del Tesauro (Opc): Ninguno.
+ 	 1.10 Edición (Opc): 1a
+ 	 1.11 Forma de presentación (O, repetible):   6. Mapa digital: Mapa representado en formato ráster o vector.
+ 	
+ 	 1.12 Enlace en línea (O). 
+ 		 1.12.1 Dirección (O): https://www.inegi.org.mx
+ 		 1.12.2 Descripción del acceso al recurso (Opc): Sitio de consulta del Uso del Suelo y Vegetación del INEGI, donde la población puede acceder a mapas, datos geográficos y documentación sobre la distribución de la vegetación natural, las actividades agrícolas, pecuarias y forestales, así como otros usos del suelo en el territorio nacional.
+ 	 1.13 Frecuencia de mantenimiento y actualización (O): 11. Cada 5 años
+ 	 1.14 Conjunto de caracteres (O): 6. Utf16: Formato de Transferencia UCS de tamaño variable de 16-bit basado en la ISO/IEC 10646.
+ 	 1.15 Nombre del archivo gráfico (Opc): 
+ 	 1.16 Descripción del uso (O): 1. Uso interno (INEGI)
+ 	El conjunto de datos se utiliza como insumo para la generación y actualización de información geográfica y ambiental del Instituto. Permite analizar la distribución de la vegetación y los usos del suelo, así como su relación con otras variables del territorio, como el clima, el relieve, los suelos y la geología. También apoya la elaboración de estudios, mapas y productos cartográficos especializados.
+ 	2. Uso externo (nacional e internacional)
+ 	La información está dirigida a dependencias gubernamentales, instituciones académicas, centros de investigación, organizaciones de la sociedad civil y empresas interesadas en el conocimiento y análisis del territorio. Se utiliza para apoyar la planeación territorial, el ordenamiento ecológico, la conservación de la biodiversidad y la evaluación de los cambios en la cobertura vegetal y los usos del suelo.
+ 	Aplicaciones principales
+ 	Estudios de deforestación, degradación y recuperación de ecosistemas.
+ 	Planeación del desarrollo urbano y regional.
+ 	Programas de conservación y restauración ambiental.
+ 	Evaluaciones de impacto ambiental.
+ 	Investigación científica sobre vegetación, biodiversidad y recursos naturales.
+ 	Elaboración de atlas, diagnósticos ambientales e indicadores territoriales.
+ 	Ejemplos de uso
+ 	La información ha servido como insumo en proyectos nacionales relacionados con los inventarios de recursos forestales, manglares, humedales y los programas de ordenamiento ecológico y territorial. Asimismo, ha contribuido a iniciativas de cooperación internacional para la elaboración de mapas ecológicos regionales y al análisis de los cambios ambientales a escala nacional.
+ 	 1.17 Proceso de producción asociado (O). 
+ 		 1.17.1 Programa de información (O, repetible):  Recursos Naturales.
+ 			 1.17.1.1 Proceso de producción (O, repetible):  Uso del Suelo y Vegetación.
+ 				 1.17.1.1.1 Siglas o acrónimo del proceso de producción (O): USYV.
+ 				 1.17.1.1.2 Ciclo de proceso de producción (O): 2022-2026.
+SECCIÓN 2. Fechas relacionadas (O).
+	2.1 Fechas de los eventos (O, repetible).
+ 		 2.1.1 Tipo de fecha (O):  2. Revisión: Fecha que especifica cuando el recurso fue examinado o reexaminado y mejorado o corregido.
+ 		 2.1.2 Fecha del evento de referencia (O):  2023-01-01
+	2.2 Fechas de los insumos (Opc, repetible).
+ 		 2.2.1 Nombre del insumo (O): Carta Climática escala 1:1,000,000 Serie I.
+ 		 2.2.2 Fecha de creación del insumo (O): 1980-01-01
+ 		 2.2.3 Fecha de inicio de verificación de campo (Opc): 
+ 		 2.2.4 Fecha final de verificación de campo (Opc): 
+ 		 2.2.1 Nombre del insumo (O): Precipitación Total Anual 1:1,000,000 Serie I.
+ 		 2.2.2 Fecha de creación del insumo (O): 1980-01-01
+ 		 2.2.3 Fecha de inicio de verificación de campo (Opc): 
+ 		 2.2.4 Fecha final de verificación de campo (Opc): 
+ 		 2.2.1 Nombre del insumo (O): Temperatura Media Anual 1:1,000,000 Serie I.
+ 		 2.2.2 Fecha de creación del insumo (O): 1983-01-01
+ 		 2.2.3 Fecha de inicio de verificación de campo (Opc): 
+ 		 2.2.4 Fecha final de verificación de campo (Opc): 
+ 		 2.2.1 Nombre del insumo (O): Evapotranspiración y Déficit del Agua 1:1,000,000 Serie I.
+ 		 2.2.2 Fecha de creación del insumo (O): 1984-01-01
+ 		 2.2.3 Fecha de inicio de verificación de campo (Opc): 
+ 		 2.2.4 Fecha final de verificación de campo (Opc): 
+ 		 2.2.1 Nombre del insumo (O): Carta Fisiográfica escala 1:1,000,000 Serie I.
+ 		 2.2.2 Fecha de creación del insumo (O): 1993-01-01
+ 		 2.2.3 Fecha de inicio de verificación de campo (Opc): 
+ 		 2.2.4 Fecha final de verificación de campo (Opc): 
+ 		 2.2.1 Nombre del insumo (O): Efectos Climáticos Regionales de Noviembre-Abril escala 1:250,000 Serie I.
+ 		 2.2.2 Fecha de creación del insumo (O): 1993-01-01
+ 		 2.2.3 Fecha de inicio de verificación de campo (Opc): 
+ 		 2.2.4 Fecha final de verificación de campo (Opc): 
+ 		 2.2.1 Nombre del insumo (O): Carta Topográfica 1:250,000 Serie II.
+ 		 2.2.2 Fecha de creación del insumo (O): 1998-01-01
+ 		 2.2.3 Fecha de inicio de verificación de campo (Opc): 
+ 		 2.2.4 Fecha final de verificación de campo (Opc): 
+ 		 2.2.1 Nombre del insumo (O): Continuo Nacional Geológico. Escala 1: 250,000 Serie I.
+ 		 2.2.2 Fecha de creación del insumo (O): 2002-01-01
+ 		 2.2.3 Fecha de inicio de verificación de campo (Opc): 
+ 		 2.2.4 Fecha final de verificación de campo (Opc): 
+ 		 2.2.1 Nombre del insumo (O): Carta Geológica escala 1:250,000 Serie I.
+ 		 2.2.2 Fecha de creación del insumo (O): 2007-01-01
+ 		 2.2.3 Fecha de inicio de verificación de campo (Opc): 
+ 		 2.2.4 Fecha final de verificación de campo (Opc): 
+ 		 2.2.1 Nombre del insumo (O): Carta Edafológica 1:250,000 Serie II.
+ 		 2.2.2 Fecha de creación del insumo (O): 2007-01-01
+ 		 2.2.3 Fecha de inicio de verificación de campo (Opc): 
+ 		 2.2.4 Fecha final de verificación de campo (Opc): 
+ 		 2.2.1 Nombre del insumo (O): Conjunto de datos vectoriales escala 1:1,000,000. Unidades climáticas.
+ 		 2.2.2 Fecha de creación del insumo (O): 2008-01-01
+ 		 2.2.3 Fecha de inicio de verificación de campo (Opc): 
+ 		 2.2.4 Fecha final de verificación de campo (Opc): 
+ 		 2.2.1 Nombre del insumo (O): Carta Hidrológica de Aguas Subterráneas escala 1:250,000 Serie II.
+ 		 2.2.2 Fecha de creación del insumo (O): 2009-01-01
+ 		 2.2.3 Fecha de inicio de verificación de campo (Opc): 
+ 		 2.2.4 Fecha final de verificación de campo (Opc): 
+ 		 2.2.1 Nombre del insumo (O): Carta Hidrológica de Aguas Superficiales escala 1:250,000 Serie II.
+ 		 2.2.2 Fecha de creación del insumo (O): 2011-01-01
+ 		 2.2.3 Fecha de inicio de verificación de campo (Opc): 
+ 		 2.2.4 Fecha final de verificación de campo (Opc): 
+ 		 2.2.1 Nombre del insumo (O): Carta de Uso del Suelo y Vegetación escala 1:250,000 Serie VI.
+ 		 2.2.2 Fecha de creación del insumo (O): 2014-01-01
+ 		 2.2.3 Fecha de inicio de verificación de campo (Opc): 
+ 		 2.2.4 Fecha final de verificación de campo (Opc): 
+ 		 2.2.1 Nombre del insumo (O): Carta de Uso del Suelo y Vegetación escala 1:250,000 Serie VII.
+ 		 2.2.2 Fecha de creación del insumo (O): 2018-01-01
+ 		 2.2.3 Fecha de inicio de verificación de campo (Opc): 
+ 		 2.2.4 Fecha final de verificación de campo (Opc): 
+ 		 2.2.1 Nombre del insumo (O): Distribución de los manglares en México en 2020, Capa Vectorial, mx_man20gw, Conjunto de datos. Geoportal del Sistema de Información sobre Biodiversidad. CONABIO 2020.
+ 		 2.2.2 Fecha de creación del insumo (O): 2020-01-01
+ 		 2.2.3 Fecha de inicio de verificación de campo (Opc): 
+ 		 2.2.4 Fecha final de verificación de campo (Opc): 
+ 		 2.2.1 Nombre del insumo (O): Bases de datos del Inventario Nacional Forestal y de Suelos (INFyS). CONAFOR. Ciclo 2004-2009, Ciclo 2009- 2014 y Ciclos 2015- 2020.
+ 		 2.2.2 Fecha de creación del insumo (O): 2020-01-01
+ 		 2.2.3 Fecha de inicio de verificación de campo (Opc): 
+ 		 2.2.4 Fecha final de verificación de campo (Opc): 
+ 		 2.2.1 Nombre del insumo (O): Conjunto de datos vectoriales de la Frontera Agrícola de México. Capa vectorial digital. SADER. Periodo 2019- 2021.
+ 		 2.2.2 Fecha de creación del insumo (O): 2021-01-01
+ 		 2.2.3 Fecha de inicio de verificación de campo (Opc): 
+ 		 2.2.4 Fecha final de verificación de campo (Opc): 
+ 		 2.2.1 Nombre del insumo (O): Imágenes Satelitales Geomedianas Landsat 8 y 9.
+ 		 2.2.2 Fecha de creación del insumo (O): 2023-01-01
+ 		 2.2.3 Fecha de inicio de verificación de campo (Opc): 
+ 		 2.2.4 Fecha final de verificación de campo (Opc): 
+ 		
+SECCIÓN 3. Parte responsable (O).
+ 	 3.1 Nombre de la persona de contacto (C):  Mtro. J. Armando Aguiar Rodríguez.
+ 	 3.2 Nombre de la organización (C):  Instituto Nacional de Estadística y Geografía - INEGI.
+ 	 3.3 Puesto del contacto (C):  Director de Servicios de Información.
+ 	 3.4 Teléfono (O, repetible):  449 910 5300 Extensiones 31 5486 y 31 5920. Lada 800 111 4634.
+ 	 3.5 Domicilio Geográfico (O): Avenida Héroe de Nacozari Sur 2301, Fraccionamiento Jardines del Parque, 20276, Aguascalientes, Aguascalientes, Aguascalientes, entre Calle INEGI, Avenida del Lago y Avenida Paseos de las Garzas.
+ 	 3.6 Código Postal (Opc): 20276
+ 	 3.7 Localidad (Opc): Aguascalientes.
+ 	 3.8 Municipio (Opc): Aguascalientes.
+ 	 3.9 Entidad Federativa (Opc): Aguascalientes.
+ 	 3.10 País (Opc): México.
+ 	 3.11 Dirección de correo electrónico del contacto (O, repetible):  atencion.usuarios@inegi.org.mx
+ 	 3.12 Direcciones o cuentas de redes sociales del contacto (Opc, repetible):  
+ 	 3.13 Enlace en línea (O): https://www.inegi.org.mx/
+ 	 3.14 Rol (O):   5. Distribuidor: Parte que distribuye el recurso.
+SECCIÓN 4. Localización geográfica (C).
+ 	 4.1 Coordenadas geográficas (O) 
+ 		 4.1.1 Coordenada límite al Oeste (O): -119.0
+ 		 4.1.2 Coordenada límite al Este (O): -85.0
+ 		 4.1.3 Coordenada límite al Sur (O): 13.0
+ 		 4.1.4 Coordenada límite al Norte (O): 32.0
+ 	 4.2 Tipo de representación espacial (O, repetible):  5. Vectorial: Formato que define objetos geométricos (puntos, líneas y polígonos) mediante la codificación explícita de sus coordenadas.
+SECCIÓN 5. Sistema de referencia (C). 
+	5.1 Sistema de Referencia Horizontal (C). 
+		5.1.1 Coordenadas Geográficas (C).
+ 			 5.1.1.1 Resolución de latitud (O): 
+ 			 5.1.1.2 Resolución de longitud (O): 
+ 			 5.1.1.3 Unidades de coordenadas geográficas (O): 
+		5.1.2 Coordenadas Planas (C).
+			5.1.2.1 Proyección Cartográfica (C).
+				5.1.2.1.1 Cónica Conforme de Lambert (Opc).
+ 					 5.1.2.1.1.1 Paralelo estándar: 17.5
+ 					 5.1.2.1.1.1 Paralelo estándar: 29.5
+ 					 5.1.2.1.1.2 Longitud del meridiano central (O): -102
+ 					 5.1.2.1.1.3 Latitud del origen de proyección (O): 12.0
+ 					 5.1.2.1.1.4 Falso este (O): 2500000.0
+ 					 5.1.2.1.1.5 Falso norte (O): 0.0
+				5.1.2.1.2 Transversa de Mercator (Opc). 
+ 					 5.1.2.1.2.1 Factor de escala en el meridiano central (O): 
+ 					 5.1.2.1.2.2 Longitud del meridiano central (O): 
+ 					 5.1.2.1.2.3 Latitud del origen de proyección (O): 
+ 					 5.1.2.1.2.4 Falso este (O): 
+ 					 5.1.2.1.2.5 Falso norte (O): 
+				5.1.2.1.3 Mercator (Opc). 
+ 					 5.1.2.1.3.1 Paralelo estándar (O): 
+ 					 5.1.2.1.3.2 Factor de escala en el ecuador (O): 
+ 					 5.1.2.1.3.2 Longitud del meridiano central (O): 
+ 					 5.1.2.1.3.4 Falso este (O): 
+ 					 5.1.2.1.3.5 Falso norte (O): 
+				5.1.2.1.4 Transversa Modificada Ejidal (Opc). 
+ 					 5.1.2.1.4.1 Factor de escala en el meridiano central (O):
+ 					 5.1.2.1.4.3 Latitud del origen de proyección (O):
+ 					 5.1.2.1.4.3 Latitud del origen de proyección (O):
+ 					 5.1.2.1.4.4 Falso este (O):
+ 					 5.1.2.1.4.5 Falso norte (O):
+ 				 5.1.2.1.5 Definición de otra proyección (Opc):
+			5.1.2.2 Sistema de coordenadas de cuadrícula (C).
+				5.1.2.2.1 Universal Transversa de Mercator (O).
+ 					 5.1.2.2.1.1 Número de zona UTM (O):
+ 					 5.1.2.2.1.2 Factor de escala en el meridiano central (O):
+ 					 5.1.2.2.1.3 Longitud del meridiano central (O):
+ 					 5.1.2.2.1.4 Latitud del origen de proyección (O):
+ 					 5.1.2.2.1.5 Falso este (O):
+ 					 5.1.2.2.1.6 Falso norte (O):
+			5.1.2.3 Sistema de coordenadas planas locales (C).
+ 				 5.1.2.3.1 Descripción del sistema (O):
+ 				 5.1.2.3.2 Información de georreferenciación del sistema (O):
+			5.1.2.4 Información del Sistema de coordenadas planas (O).
+ 				 5.1.2.4.1 Método codificado de coordenada plana (O): Par coordenado.
+				5.1.2.4.2 Representación de coordenadas planas (C).
+ 					 5.1.2.4.2.1 Resolución de abscisa (O): 1.0
+ 					 5.1.2.4.2.2 Resolución de ordenada (O): 1.0
+				5.1.2.4.3 Representación de distancia y rumbo (C).
+ 					 5.1.2.4.3.1 Resolución de distancia (O):
+ 					 5.1.2.4.3.1 Resolución de distancia (O):
+ 					 5.1.2.4.3.3 Unidades de rumbo (O):
+ 					 5.1.2.4.3.4 Dirección del rumbo de referencia (O):
+ 					 5.1.2.4.3.5 Meridiano del rumbo de referencia (O):
+ 				 5.1.2.4.4 Unidades de distancia plana (O): Metros.
+		5.1.3 Coordenadas locales (C).
+ 			 5.1.3.1 Descripción local (O):
+ 			 5.1.3.2 Información de georreferenciación local (O):
+		5.1.4 Modelo geodésico (Opc). 
+ 			 5.1.4.1 Nombre del datum horizontal (O): 6. ITRF92 época 1988.0.
+ 			 5.1.4.2 Nombre del elipsoide (O): 2. Sistema Geodésico de Referencia de 1980 (GRS80).
+ 			 5.1.4.3 Semieje mayor (O): 6378137.0
+ 			 5.1.4.4 Factor de denominador de achatamiento (O): 298.2572221
+	5.2 Sistema de Referencia Vertical (C).
+		5.2.1 Definición del sistema de altitud (Opc). 
+ 			 5.2.1.1 Nombre del datum de altitud (O):
+ 			 5.2.1.2 Resolución de altitud:
+ 			 5.2.1.3 Unidades de distancia de altitud (O):
+ 			 5.2.1.4 Método codificado de altitud (O):
+		5.2.2 Definición del sistema de profundidad (Opc). 
+ 			 5.2.2.1 Nombre del datum de profundidad (O):
+ 			 5.2.2.2 Resolución de profundidad:
+ 			 5.2.2.3 Unidades de distancia de profundidad (O):
+ 			 5.2.2.4 Método codificado de profundidad (O):
+SECCIÓN 6. Calidad de los datos.
+	6.1 Linaje (O):
+ 		 6.1.1 Enunciado (O): El Conjunto de datos vectoriales de Uso del Suelo y Vegetación Escala 1:250 000 Serie VIII. Capa unión, se elaboró a partir de la actualización de la Serie VII. Para ello se utilizaron imágenes satelitales Landsat 8 y 9 procesadas especialmente para facilitar la identificación de cambios en la cobertura terrestre, así como información obtenida mediante verificaciones en campo y la identificación en laboratorio de especies vegetales recolectadas durante los trabajos de campo.
+ 		Los conjuntos de datos generados para cada región del país se integraron para conformar una cobertura continua de todo el territorio nacional, incluyendo el territorio insular.
+ 		Durante este proceso se aplicaron controles de calidad y validaciones espaciales para asegurar que la información mantuviera una clasificación uniforme, que los límites entre áreas fueran consistentes y que los datos se integraran sin interrupciones en todo el país.
+	6.2 Nivel o Alcance de los datos (O):
+ 		 6.2.1 Nivel: 2. Conjunto de datos geoespaciales: La totalidad de los datos que corresponden a un área geográfica con límites y escala determinados.
+	6.3 Pasos del proceso (O, repetible).
+ 		 6.3.1 Descripción de los pasos del proceso: 1. Compilación, análisis y actualización preliminar
+ 		Se compilaron y analizaron los insumos cartográficos correspondientes por área operativa. Para ello, el territorio nacional se segmentó en bloques que agrupan conjuntos de datos a escala 1:250 000.
+ 		El insumo base consistió en la información vectorial de Uso del Suelo y Vegetación Serie VII, empleando como referencia principal la interpretación de geomedianas de imágenes de satélite Landsat 8 y 9. Asimismo, se efectuó un análisis de contexto geográfico y ecológico mediante el examen de variables ambientales y antropogénicas, apoyado en el siguiente material de referencia:
+ 		- Factores biofísicos: Cartografía digital de topografía, fisiografía, climatología y geología.
+ 		- Dinámicas antropogénicas: Datos de actividades humanas que inducen cambios en la cobertura del suelo, tales como fronteras agrícolas, expansión urbana y perturbaciones por actividades forestales o agropecuarias.
+ 		- Revisión documental: Bibliografía especializada sobre la vegetación de la región o zonas análogas.
+ 		Como resultado de este análisis integral, se generó la actualización preliminar de cada bloque mediante la incorporación, eliminación o modificación de polígonos, así como el ajuste de su clasificación y atributos. Finalmente, se definieron los sitios de verificación y los itinerarios metodológicos que estructuraron el programa de trabajo de campo.
+ 		 6.3.2 Tecnología utilizada (O):
+ 			 6.3.2.1 Hardware: Computadora Personal con Procesador Intel(R) Core(TM) Ultra 9 285 (2.50 GHz) RAM 64.0 GB
+ 			 6.3.2.2 Software: Windows 11 Enterprise
+ 			Sistemas de Información Geográfica ArcGIS Desktop 10.8.1 y gestor de bases de datos.
+ 		 6.3.3 Fuentes (O):
+ 			 6.3.3.1 Descripción de las fuentes (O, repetible): Conjunto de Datos Vectoriales de Uso del Suelo y Vegetación escala 1:250 000 Serie VII (Conjunto Nacional). Fuente: INEGI 2018.
+ 			 6.3.3.1 Descripción de las fuentes (O, repetible): Conjunto de Datos Vectoriales de la Carta Topográfica escala 1:250 000, Serie III. Fuente: INEGI 1997.
+ 			 6.3.3.1 Descripción de las fuentes (O, repetible): Conjunto de Datos Vectoriales Edafológicos escala 1:250 000 Serie II. Fuente: INEGI 2007
+ 			 6.3.3.1 Descripción de las fuentes (O, repetible): Continuo Nacional Geológico escala 1:250 000. Fuente: INEGI 2002
+ 			 6.3.3.1 Descripción de las fuentes (O, repetible): Continuo Nacional Fisiográfico escala 1:1 000 000. Fuente: INEGI 2002.
+ 			 6.3.3.1 Descripción de las fuentes (O, repetible): Continuo Nacional de Datos Climáticos escala 1: 1 000 000 SERIE I. Fuente: INEGI 1980.
+ 			 6.3.3.1 Descripción de las fuentes (O, repetible): Continuo de Elevaciones Mexicano, Resolución espacial 30m. Fuente: INEGI 2010.
+ 			 6.3.3.1 Descripción de las fuentes (O, repetible): Imágenes Geomedianas derivadas de la constelación Landsat 8 y 9 año base 2023 por Técnicas de Procesamiento de Recursos Naturales. Fuente: INEGI 2023
+ 		  
+ 		 6.3.1 Descripción de los pasos del proceso: 2. Verificación en campo
+ 		Esta fase tuvo como objetivo recabar evidencias directas para validar o rectificar la cartografía preliminar. El levantamiento se ejecutó mediante dos esquemas de muestreo sobre rutas preestablecidas:
+ 		- Sitios de verificación dirigidos: Localidades seleccionadas de manera prioritaria en gabinete, donde se realizó una evaluación detallada mediante observación directa para identificar coberturas vegetales y sistemas de producción (agrícola, pecuario, forestal, entre otros). En estos puntos se capturó información cualitativa local sobre fitonimia (nombres comunes), usos regionales de las especies, tipología de cultivos, así como dinámicas de manejo y actividades primarias.
+ 		- Puntos de observación aleatorios: Sitios distribuidos al azar sobre los trayectos para robustecer los datos de los sitios dirigidos. En ellos se registró la clave taxonómica o de uso del suelo observada junto con variables del entorno inmediato, respaldando los registros mediante fotografías georreferenciadas.
+ 		Durante los recorridos se integraron dos componentes técnicos fundamentales:
+ 		1. Caracterización ecológica: Análisis de la interacción de factores biofísicos (geología, edafología, relieve, fisiografía y variables climáticas) que configuran las unidades ecológicas locales.
+ 		2. Colecta botánica: Recolección de ejemplares de especies clave de las comunidades vegetales y de aquellas representativas de etapas sucesionales asociadas a perturbaciones naturales o antropogénicas.
+ 		El consolidado de datos de campo, testimonios locales, registros botánicos y material fotográfico conformó el sustento técnico para la corrección definitiva de la capa vectorial preliminar. Las actividades se ejecutaron disponiendo de los insumos, herramientas y equipamiento especializado necesarios.
+ 		 6.3.2 Tecnología utilizada (O):
+ 			 6.3.2.1 Hardware: Computadora Personal con Procesador Intel(R) Core(TM) Ultra 9 285 (2.50 GHz) RAM 64.0 GB
+ 			 6.3.2.2 Software: Windows 11 Enterprise
+ 			Sistemas de Información Geográfica ArcGIS Desktop 10.8.1 y gestor de bases de datos.
+ 		 6.3.3 Fuentes (O):
+ 			 6.3.3.1 Descripción de las fuentes (O, repetible): Avance de edición de Conjunto De Datos Vectoriales De Uso Del Suelo y Vegetación Escala 1:250 000, SERIE VIII al momento del operativo.
+ 			 6.3.3.1 Descripción de las fuentes (O, repetible): Imágenes Geomedianas derivadas de la constelación Landsat 8 y 9 año base 2023 por Técnicas de Procesamiento de Recursos Naturales. Fuente: INEGI 2023
+ 			 6.3.3.1 Descripción de las fuentes (O, repetible): Conjunto de Datos Vectoriales de Uso del Suelo y Vegetación escala 1:250 000 Serie VII (Conjunto Nacional). Fuente: INEGI 2018.
+ 		  
+ 		 6.3.1 Descripción de los pasos del proceso: 3. Actualización de la información poligonal y creación de capas
+ 		Una vez concluidos los trabajos de campo, se procedió a integrar la información obtenida en campo y reinterpretar la cartografía preliminar bajo las siguientes vertientes metodológicas:
+ 		- Análisis florístico y vegetación: Los ejemplares botánicos recolectados se procesaron para su identificación taxonómica y generación del listado florístico oficial. La correlación entre este listado y los sitios de verificación permitió determinar de manera definitiva los tipos de vegetación y su condición sucesional, confrontando y corroborando las signaturas espectrales observadas en las imágenes de satélite.
+ 		- Componente agrícola: Los datos recabados en campo y la identificación de las muestras de cultivos sirvieron de insumo para ajustar el uso del suelo agrícola.
+ 		Criterios de edición cartográfica y fotointerpretación
+ 		El proceso de reinterpretación e integración de datos derivó en la edición geométrica definitiva de los polígonos y la actualización de su base de atributos por cada bloque digital. Los trabajos de fotointerpretación de imágenes se ejecutaron a una escala visual de 1:50,000, aplicando una Unidad Mínima Cartografiable (UMC) de 10 hectáreas tanto para las clases de agricultura como para las de vegetación.
+ 		Compatibilidad entre series
+ 		Para garantizar la comparabilidad histórica de la información entre la Serie VIII y las series precedentes, se reestructuró la codificación de las clases de vegetación y usos agropecuarios, identificando y resolviendo las discrepancias temáticas detectadas en las capas adyacentes o previas.
+ 		 6.3.2 Tecnología utilizada (O):
+ 			 6.3.2.1 Hardware: Computadora Personal con Procesador Intel(R) Core(TM) Ultra 9 285 (2.50 GHz) RAM 64.0 GB
+ 			 6.3.2.2 Software: Windows 11 Enterprise
+ 			Sistemas de Información Geográfica ArcGIS Desktop 10.8.1 y gestor de bases de datos.
+ 		 6.3.3 Fuentes (O):
+ 			 6.3.3.1 Descripción de las fuentes (O, repetible): Imágenes Geomedianas derivadas de la constelación Landsat 8 y 9 año base 2023 por Técnicas de Procesamiento de Recursos Naturales. Fuente: INEGI 2023
+ 			 6.3.3.1 Descripción de las fuentes (O, repetible): Conjunto de Datos Vectoriales de Uso del Suelo y Vegetación escala 1:250 000 Serie VII (Conjunto Nacional). Fuente: INEGI 2018.
+ 		  
+ 		 6.3.1 Descripción de los pasos del proceso: 4. Homogeneización geográfica y control de continuidad
+ 		Una vez rectificada la clasificación de los polígonos y concluidos los controles de calidad iniciales, se ejecuta un procedimiento de empalme topológico denominado “ligues”, el cual consiste en suprimir las líneas divisorias entre cuadrantes (tiles) y fusionar las geometrías fragmentadas para garantizar la continuidad espacial del continuo nacional. 
+ 		Este proceso de comparación y ajuste con bloques adyacentes se desarrolla en dos fases (interna por bloque y externa entre colindancias) mediante la verificación de dos componentes críticos: por un lado, la continuidad espacial, subdividida en los rubros geométrico (exactitud posicional de contornos y líneas), de clasificación (grandes tipos de cobertura) y de atributos descriptivos (como el estado de vegetación secundaria). Por el otro, la continuidad estructural, que valida rigurosamente la arquitectura de la base de datos (nombre, tipo, longitud y orden de los campos). 
+ 		Finalmente, el proceso asegura la consistencia conceptual y geométrica general, resolviendo cualquier discrepancia limítrofe y homologando las relaciones jerárquicas del diseño en sus niveles ecológico-florístico-fisonómico, agrícola-pecuario-forestal y de datos complementarios.
+ 		 6.3.2 Tecnología utilizada (O):
+ 			 6.3.2.1 Hardware: Computadora Personal con Procesador Intel(R) Core(TM) Ultra 9 285 (2.50 GHz) RAM 64.0 GB
+ 			 6.3.2.2 Software: Windows 11 Enterprise
+ 			Sistemas de Información Geográfica ArcGIS Desktop 10.8.1 y gestor de bases de datos.
+ 		 6.3.3 Fuentes (O):
+ 			 6.3.3.1 Descripción de las fuentes (O, repetible): Imágenes Geomedianas derivadas de la constelación Landsat 8 y 9 año base 2023 por Técnicas de Procesamiento de Recursos Naturales. Fuente: INEGI 2023
+ 			 6.3.3.1 Descripción de las fuentes (O, repetible): Conjunto de Datos Vectoriales de Uso del Suelo y Vegetación escala 1:250 000 Serie VII (Conjunto Nacional). Fuente: INEGI 2018.
+ 		  
+ 		 6.3.1 Descripción de los pasos del proceso: 5. Generación del conjunto poligonal base
+ 		La construcción del Conjunto Poligonal Base (CPB) consistió en el ensamble de las geometrías en las colindancias de los conjuntos de datos para consolidar la cobertura continua del territorio nacional. La correspondencia absoluta de la información se garantizó mediante la validación cruzada de seis campos de atributos específicos cuyos valores configuran las claves nemotécnicas de la Serie VIII; ante cualquier inconsistencia en al menos uno de estos seis indicadores en los límites de los mapas, se procedió al análisis y rectificación de la discrepancia temática y geométrica.
+ 		Durante el proceso de incorporación al Continuo Nacional, se implementaron rutinas automatizadas de validación topográfica y consistencia lógica. 
+ 		Todo el proceso de edición vectorial se gestionó mediante el formato de Geodatabase, cuya arquitectura tecnológica permite preservar la integridad morfológica (perímetro y área) de las unidades temáticas. Finalmente, los bloques liberados se incorporaron al Continuo Nacional de la Serie VIII y fueron transferidos al Departamento de Procesamiento de Datos para su validación institucional final.
+ 		 6.3.2 Tecnología utilizada (O):
+ 			 6.3.2.1 Hardware: Computadora Personal con Procesador Intel(R) Core(TM) Ultra 9 285 (2.50 GHz) RAM 64.0 GB
+ 			 6.3.2.2 Software: Windows 11 Enterprise
+ 			Sistemas de Información Geográfica ArcGIS Desktop 10.8.1 y gestor de bases de datos.
+ 		 6.3.3 Fuentes (O):
+ 			 6.3.3.1 Descripción de las fuentes (O, repetible): Imágenes Geomedianas derivadas de la constelación Landsat 8 y 9 año base 2023 por Técnicas de Procesamiento de Recursos Naturales. Fuente: INEGI 2023
+ 			 6.3.3.1 Descripción de las fuentes (O, repetible): Conjunto de Datos Vectoriales de Uso del Suelo y Vegetación escala 1:250 000 Serie VII (Conjunto Nacional). Fuente: INEGI 2018.
+ 		  
+ 		 6.3.1 Descripción de los pasos del proceso: 6. Generación de capas complementarias de información
+ 		Con el propósito de concentrar y disponer los insumos cartográficos de manera estructurada para el análisis de los especialistas, se diseñó una Geodatabase (GDB) institucional. Esta base de datos geoespacial consolidó las coberturas temáticas complementarias, organizadas en cuatro clases de entidad geográfica (Feature Classes) bajo la siguiente arquitectura lógica:
+ 		Clase de entidad lineal (Polyline Feature Class): Contiene las capas vectoriales asociadas a variables y elementos de importancia ecológica.
+ 		Clases de entidad puntual (Point Feature Classes): Estructuradas en tres componentes independientes para optimizar las consultas espaciales:
+ 		-Componente Agrícola: Registra la ubicación y distribución de cultivos agrícolas específicos.
+ 		-Componente Botánico: Almacena las coordenadas y registros de especies vegetales identificadas.
+ 		-Componente Temático General: Integra las demás capas complementarias restantes del diseño conceptual de la Serie VIII.
+ 		Esta organización de la información en una base de datos integrada optimizó los tiempos de procesamiento y contribuyó a mantener la consistencia e integridad de los datos temáticos durante las fases de edición y actualización cartográfica.
+ 		 6.3.2 Tecnología utilizada (O):
+ 			 6.3.2.1 Hardware: Computadora Personal con Procesador Intel(R) Core(TM) Ultra 9 285 (2.50 GHz) RAM 64.0 GB
+ 			 6.3.2.2 Software: Windows 11 Enterprise
+ 			Sistemas de Información Geográfica ArcGIS Desktop 10.8.1 y gestor de bases de datos.
+ 		 6.3.3 Fuentes (O):
+ 			 6.3.3.1 Descripción de las fuentes (O, repetible): Imágenes Geomedianas derivadas de la constelación Landsat 8 y 9 año base 2023 por Técnicas de Procesamiento de Recursos Naturales. Fuente: INEGI 2023
+ 			 6.3.3.1 Descripción de las fuentes (O, repetible): Conjunto de Datos Vectoriales de Uso del Suelo y Vegetación escala1:250 000 Serie VII (Conjunto Nacional). Fuente: INEGI 2018.
+ 		  
+	6.4 Control de calidad (O, repetible).
+		6.4.1 Criterio (O, repetible).
+ 			 6.4.1.2 Consistencia lógica (C, repetible).
+ 				 6.4.1.2.1 Subcriterio (O, repetible): Consistencia conceptual.
+ 				 6.4.1.2.2 Ámbito de la revisión (O, repetible): El control se aplica al Conjunto nacional base -capa unión- a través del diseño, definición de valores de dominio, restricciones de valores y reglas topológicas dentro de un formato de GDB de ArcGIS.
+ 				Para este fin la información del conjunto de datos se modela y coteja con el Diccionario de Datos de Uso del Suelo y Vegetación 2026, así como con el sistema de clasificación documentado en la Guía de Interpretación de Uso del Suelo.
+ 		 6.4.2 Descripción del control de calidad (O): Mediante el uso de herramientas de ArcGIS, se establecen los valores válidos por dominio, las restricciones y la subordinación de cada atributo. De este modo, el diseño de la GDB se constituye como el eje del control operativo.
+ 			 6.4.2.1 Tipo de inspección: Completa.
+ 			 6.4.2.2 Tipo de muestreo (C): 
+ 			 6.4.2.3 Tamaño de la muestra (C): 
+ 			 6.4.2.4 Porcentaje de la muestra (C): 
+ 			 6.4.2.5 Explicación de la revisión (O): Se evalúa la consistencia temática de los valores por dominio, así como la coherencia y el cumplimiento de las restricciones de valor derivadas de la relación jerárquica entre los atributos de cada objeto.
+ 			 6.4.2.6 Resultado (O, repetible): 100 			 6.4.2.7 Nivel de conformidad (Opc): 
+ 			 6.4.2.8 Datos de referencia (O): Diccionario de Datos de Uso del Suelo y Vegetación 2026
+ 			 6.4.2.9 Fecha o periodo de realización (O): 2024-2026
+ 			 6.4.2.10 Evaluador (O): Departamento de Vegetación y Uso del Suelo
+ 			 6.4.2.11 Observaciones (Opc): Ninguna
+		6.4.1 Criterio (O, repetible).
+ 			 6.4.1.2 Consistencia lógica (C, repetible).
+ 				 6.4.1.2.1 Subcriterio (O, repetible): Consistencia topológica.
+ 				 6.4.1.2.2 Ámbito de la revisión (O, repetible): La validación topológica se aplica al conjunto nacional -capa unión- en su totalidad desde el principio del proceso de edición y actualización y se corrobora al final.
+ 				La validación topológica se implementó mediante herramientas de ArcGIS, aplicando los criterios de empalme topológico.
+ 		 6.4.2 Descripción del control de calidad (O): La revisión topológica se realiza mediante el uso de herramientas de ArcGIS. Se aplican las reglas topológicas de no sobreposición de polígonos y de no vacíos.
+ 			 6.4.2.1 Tipo de inspección: Completa.
+ 			 6.4.2.2 Tipo de muestreo (C): 
+ 			 6.4.2.3 Tamaño de la muestra (C): 
+ 			 6.4.2.4 Porcentaje de la muestra (C): 
+ 			 6.4.2.5 Explicación de la revisión (O): El proceso garantiza la cobertura nacional completa y previene errores de omisión, desplazamientos o sobreposiciones.
+ 			 6.4.2.6 Resultado (O, repetible): 100 			 6.4.2.7 Nivel de conformidad (Opc): 
+ 			 6.4.2.8 Datos de referencia (O): No se aplica
+ 			 6.4.2.9 Fecha o periodo de realización (O): 15 de julio 2026
+ 			 6.4.2.10 Evaluador (O): Departamento de Vegetación y Uso del Suelo; Departamento de Recursos Naturales y Medio Ambiente y Departamento de Información Temática
+ 			 6.4.2.11 Observaciones (Opc): Ninguna
+		6.4.1 Criterio (O, repetible).
+ 			 6.4.1.2 Consistencia lógica (C, repetible).
+ 				 6.4.1.2.1 Subcriterio (O, repetible): Consistencia de formato.
+ 				 6.4.1.2.2 Ámbito de la revisión (O, repetible): Se verifica la estructura de la tabla de atributos con el Diccionario de Datos de Uso del Suelo y Vegetación 2026.
+ 		 6.4.2 Descripción del control de calidad (O): La estructura de la GDB está diseñada en total conformidad con las especificaciones del Diccionario de Datos de Uso del Suelo y Vegetación 2026.
+ 			 6.4.2.1 Tipo de inspección: Completa.
+ 			 6.4.2.2 Tipo de muestreo (C): 
+ 			 6.4.2.3 Tamaño de la muestra (C): 
+ 			 6.4.2.4 Porcentaje de la muestra (C): 
+ 			 6.4.2.5 Explicación de la revisión (O): Se coteja que el formato de la GDB coincida con las especificaciones técnicas del Diccionario de Datos de Uso del Suelo y Vegetación 2026; en caso de haber discrepancias, este se ajusta. La revisión se aplica en 2 etapas. La primera en el diseño de la GDB y su aplicación durante la edición. La segunda etapa se realiza durante el ensamblaje del continuo nacional, ambas etapas se realizan por el área responsable de la edición.
+ 			La validación final es realizada por el departamento de Procesamiento de Datos de la Subdirección de Análisis, Procesamiento y Modelado.
+ 			 6.4.2.6 Resultado (O, repetible): 100 			 6.4.2.7 Nivel de conformidad (Opc): 
+ 			 6.4.2.8 Datos de referencia (O): Diccionario de Datos de Uso del Suelo y Vegetación 2026.
+ 			 6.4.2.9 Fecha o periodo de realización (O): 2024-2026.
+ 			 6.4.2.10 Evaluador (O): Departamento de Vegetación y Uso del Suelo; Departamento de Recursos Naturales y Medio Ambiente y Departamento de Información Temática
+ 			 6.4.2.11 Observaciones (Opc): Ninguna
+		6.4.1 Criterio (O, repetible).
+ 			 6.4.1.2 Consistencia lógica (C, repetible).
+ 				 6.4.1.2.1 Subcriterio (O, repetible): Consistencia de dominio.
+ 				 6.4.1.2.2 Ámbito de la revisión (O, repetible): Se verifica que los valores de dominio cumplan con lo estipulado en el Diccionario de Datos de Uso del Suelo y Vegetación 2026.
+ 		 6.4.2 Descripción del control de calidad (O): Se diseña la GDB definiendo los dominios y valores válidos para cada atributo, garantizando su cumplimiento durante el proceso de edición. Posteriormente, se valida que los registros del conjunto de datos se apeguen estrictamente a las especificaciones conceptuales establecidas.
+ 			 6.4.2.1 Tipo de inspección: Completa.
+ 			 6.4.2.2 Tipo de muestreo (C): 
+ 			 6.4.2.3 Tamaño de la muestra (C): 
+ 			 6.4.2.4 Porcentaje de la muestra (C): 
+ 			 6.4.2.5 Explicación de la revisión (O): Se corrobora que todos los valores de dominio sean validos.
+ 			 6.4.2.6 Resultado (O, repetible): 100 			 6.4.2.7 Nivel de conformidad (Opc): 
+ 			 6.4.2.8 Datos de referencia (O): Diccionario de Datos de Uso del Suelo y Vegetación 2026.
+ 			 6.4.2.9 Fecha o periodo de realización (O): 2024-2026
+ 			 6.4.2.10 Evaluador (O): Departamento de Vegetación y Uso del Suelo; Departamento de Recursos Naturales y Medio Ambiente y Departamento de Información Temática
+ 			 6.4.2.11 Observaciones (Opc): Ninguna
+		6.4.1 Criterio (O, repetible).
+ 			 6.4.1.5 Exactitud temática (C, repetible).
+ 				 6.4.1.5.1 Subcriterio (O, repetible): Corrección de la clasificación.
+ 				 6.4.1.5.2 Ámbito de la revisión (O, repetible): Prueba 1. Inspección por muestreo de aceptación. Basado en la ISO 2859. Se aplica sobre el producto final Conjunto De Datos Vectoriales De Uso Del Suelo y Vegetación Escala 1:250 000, SERIE VIII. Capa Unión.
+ 		 6.4.2 Descripción del control de calidad (O): a) Conforme a la ISO 2859, se seleccionó un plan de muestreo normal ya que esta actividad se vinculó a un esquema de supervisión sobre el trabajo de fotointerpretación que realizan los especialistas de Uso del Suelo y Vegetación y el nivel normal implica un proceso de retroalimentación constante entre el supervisor y el analista.
+ 		 
+ 		b) El tamaño de muestra se determinó con base en el número de polígonos por revisar y la extracción de la muestra se basa en un razonamiento estadístico que considera que los errores en la asignación de la clave de los polígonos se distribuyen de manera aleatoria, que una muestra es lo suficientemente grande que permite inferir la calidad del bloque de polígonos completo y que duplicar el tamaño del lote no exige duplicar la muestra para tener el mismo nivel de confianza.
+ 		c) Se revisaron los polígonos elegidos aleatoriamente y con base en el tamaño mínimo de aceptación o de rechazo se acepta o se regresan al especialista de polígonos. El tamaño se definió con base en el nivel de calidad aceptable que es una decisión de gestión del riesgo. El nivel de calidad aceptable se refiere al máximo porcentaje promedio de unidades no conformes que se considera aceptable en el proceso de fotointerpretación. La ISO 2859 contempla curvas de operación características que se traducen en tablas que facilita el proceso de inspección por muestreo. 
+ 		d) La revisión de los polígonos se realizó de manera iterativa hasta alcanzar el nivel de calidad aceptable. Esto sucedió en la primera o hasta la décima revisión.
+ 		e) La revisión se hizo de manera paulatina hasta alcanzar la superficie total de cada cuadrícula (tile) que se compone de 5,000 por 5,000 pixeles. 
+ 		f) Se calculó el porcentaje promedio de confiabilidad de la revisión (CR) dividiendo el número de polígonos aceptados o identificados como correctos (pa) por el revisor entre el número de polígonos de la muestra (n) y multiplicados por 100. [CR=((pa/n) x 100)
+ 			 6.4.2.1 Tipo de inspección: Muestral.
+ 			 6.4.2.2 Tipo de muestreo (C): Aleatorio estratificado
+ 			 6.4.2.3 Tamaño de la muestra (C): Fue variable en cada revisión según avances entregados y tamaño final de tile, conforme a la tabla de la ISO 2859.
+ 			 6.4.2.5 Explicación de la revisión (O): Quincenalmente, el especialista entregaba un lote de polígonos al supervisor para su revisión conforme a la norma ISO 2859. Con base en esta, el supervisor determinaba el tamaño de la muestra y evaluaba los criterios e insumos de fotointerpretación. Dependiendo del Nivel de Calidad Aceptable (AQL), el lote se aceptaba o rechazaba de manera iterativa hasta la liberación final de la carga de trabajo, requiriendo entre una y quince revisiones por área.
+ 			 6.4.2.7 Nivel de conformidad (Opc): 
+ 			 6.4.2.8 Datos de referencia (O): Imágenes Geomedianas Landsat 8 y 9 año 2023.
+ 			Diccionario de Datos de Uso del Suelo y Vegetación 2026. escala 1:250 000.
+ 			Servicio de imágenes One Atlas.
+ 			 6.4.2.9 Fecha o periodo de realización (O): Periodo de realización 2024-2026
+ 			 6.4.2.10 Evaluador (O): Departamento de Vegetación y Uso del Suelo; Departamento de Recursos Naturales y Medio Ambiente y Departamento de Información Temática
+ 			 6.4.2.11 Observaciones (Opc): Ninguna
+	6.5 Evaluación de la calidad (Opc, repetible).
+ 		 6.5.1 Nombre de la prueba (O) Evaluación de la exactitud temática. Basado en la ISO 19157
+ 		 6.5.2 Criterio (O, repetible).
+ 			 6.5.2.5 Exactitud temática (C, repetible).
+ 				 6.5.2.5.1 Subcriterio (O, repetible): Corrección de la clasificación.
+ 				 6.5.2.5.2 Ámbito de la evaluación (O, repetible) Conjunto de datos a nivel nacional
+ 		 6.5.3 Descripción de la prueba (O).
+ 			 6.5.3.2 Tipo de inspección (O): Muestral.
+ 			 6.5.3.3 Tipo de muestreo (C): Aleatorio estratificado
+ 			 6.5.3.4 Tamaño de la muestra (C): 1500
+ 			 6.5.3.6 Nombre del indicador (O): Exactitud temática (Exactitud Total, Exactitud del Productor y Exactitud del Usuario).
+ 			 6.5.3.7 Interpretación del indicador (O).: Porcentaje de número de polígonos clasificados correctamente dentro de la muestra.
+ 				 6.5.3.8.1 Cuantitativo (O, repetible).
+ 					 6.5.3.8.1.1 Valor (O): 85.6
+ 					 6.5.3.8.1.2 Unidad de valor (O): Porcentaje
+ 		 6.5.4 Nivel de conformidad de calidad (Opc): 
+ 		 6.5.5 Datos de referencia (O): Imágenes Geomedianas Landsat 8 y 9 año 2023.
+ 		Diccionario de Datos de Uso del Suelo y Vegetación 2026. escala 1:250 000.
+ 		Servicio de imágenes One Atlas.
+ 		 6.5.6 Código identificador de la prueba (Opc): 
+ 		 6.5.7 Fecha o periodo de realización (O): 15 al 30 de julio de 2026
+ 		 6.5.8 Evaluador (O): Departamento de Vegetación y Uso del Suelo y Subdirección de Edafología y Vegetación; Departamento de Recursos Naturales y Medio Ambiente y Departamento de Información Temática
+ 		 6.5.9 Observaciones (Opc): 
+ 		  
+SECCIÓN 7. Entidades y atributos (C).
+ 	 7.1 Descripción general de entidades y atributos (O): Los rasgos geográficos representados se definen como entidades con un componente de representación geométrica y un componente con atributos que los describen. Se le asocia un nombre con el fin de distinguirla de otras entidades (ejemplo: carretera, presa, línea de transmisión, eje estructural, área agrícola, etc.). Las entidades están descritas en los Diccionarios de Datos, de acuerdo con el tema y la escala.
+ 	 7.2 Cita del detalle de entidades y atributos (O): El Diccionario de datos de Uso del Suelo y Vegetación 2026. Escala 1:250 000., contiene una descripción completa de las entidades y atributos representados.
+ 	El Diccionario de datos de Uso del Suelo y Vegetación. Escala 1:250 000. Versión 3, contiene una descripción completa de las entidades y atributos representados. Disponible en https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/nueva_estruc/702825063443.pdf
+ 	El Diccionario de datos de uso del suelo y vegetación. (Vectorial). Esc. 1: 1 000 000. Sistema Nacional de Información Geográfica. Disponible en https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/historicos/2104/702825222925/702825222925_1.pdf
+ 	El Diccionario de datos de uso del suelo y vegetación. (Alfanumérico). Sistema Nacional de Información Geográfica. Disponible en https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/historicos/2104/702825223960/702825223960_1.pdf
+SECCIÓN 8. Distribución (Opc).
+ 	
+ 	
+ 	 8.3 Responsabilidad de distribución (Opc, repetible): 
+ 	 8.4 Formato de distribución (Opc).
+ 		 8.4.1 Nombre del formato (O): ShapeFile (.shp)
+ 		 8.4.2 Versión del formato (O): No Aplica.
+SECCIÓN 9. Información de los metadatos (O).
+ 	 9.1 Nombre de la Norma (O): ISO 19115 Información Geográfica - Metadatos (Norma Técnica para Metadatos).
+ 	 9.2 Versión de la Norma (O): 2025 (02).
+ 	 9.3 Idioma (O): ES - Español.
+ 	 9.4 Punto de contacto (O).
+ 		 9.4.1 Nombre de la persona de contacto (C):  Lic. Rafael Arrioja Urzúa.
+ 		 9.4.2 Nombre de la organización (C):  Instituto Nacional de Estadística y Geografía - INEGI.
+ 		 9.4.3 Puesto del contacto (C):  Jefe del Departamento de Administración de Metadatos.
+ 		 9.4.4 Teléfono (O, repetible):  449 910 5300. Extensiones 31 1750 y 31 5631.
+ 		 9.4.5 Domicilio Geográfico (O): Avenida Héroe de Nacozari Sur 2301, Fraccionamiento Jardines del Parque, 20276, Aguascalientes, Aguascalientes, Aguascalientes, entre Calle INEGI, Avenida del Lago y Avenida Paseos de las Garzas.
+ 		 9.4.6 Código postal (Opc): 20276
+ 		 9.4.7 Localidad (Opc): Aguascalientes.
+ 		 9.4.8 Municipio (Opc): Aguascalientes.
+ 		 9.4.9 Entidad Federativa (Opc): Aguascalientes.
+ 		 9.4.10 País (Opc): México.
+ 		 9.4.11 Dirección de correo electrónico del contacto (O, repetible):  rafael.arrioja@inegi.org.mx
+ 		 9.4.12 Direcciones o cuentas de redes sociales del contacto (Opc):  
+ 		 9.4.13 Enlace en línea (O): https://www.inegi.org.mx/
+ 		 9.4.14 Rol (O): 2. Contacto: Parte que puede ser contactada para obtener información sobre el recurso o adquisición de este.
+ 	 9.5 Fechas (O, repetible).
+ 		 9.5.1 Tipo de fecha (O):  1. Creación: Fecha que especifica cuando fue creado el recurso.
+ 		 9.5.2 Fecha del evento de referencia (O):  2026-09-11
+ 	 9.6 Conjunto de caracteres (O): 6. Utf16:  Formato de Transferencia UCS de tamaño variable de 16-bit basado en la ISO/IEC 10646.

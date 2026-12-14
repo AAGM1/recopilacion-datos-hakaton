@@ -1,0 +1,579 @@
+<?xml version = "1.0" encoding = "ISO-8859-1"?>
+<Metadata>
+<MD_DataIdentification>
+<title>Conjunto De Datos Vectoriales De Uso Del Suelo y Vegetación Escala 1:250 000, SERIE VIII. Capa Unión.</title>
+<purpose>Proporcionar información geográfica actualizada y comparable sobre la ubicación, distribución y extensión de los tipos de vegetación y los usos del suelo en México, para identificar y analizar sus cambios a lo largo del tiempo y apoyar la investigación, la planeación territorial, el manejo sustentable de los recursos naturales, la conservación de la biodiversidad y la formulación de políticas públicas.</purpose>
+<abstract>El Conjunto de Datos Vectoriales de Uso del Suelo y Vegetación, Serie VIII, escala 1:250 000, contiene información sobre la ubicación, distribución y extensión de los tipos de vegetación y de los usos agrícolas del suelo en el territorio nacional. También muestra el grado de conservación de la vegetación e identifica la condición, primaria o secundaria, y en su caso la etapa secundaria en la que se encuentra.
+
+La información se generó mediante la aplicación de técnicas de interpretación sobre imágenes satelitales Landsat 8 y 9 (geomedianas generadas a partir de composición de escenas de del periodo 2023) y generalización cartográfica, con apoyo de datos recabados en recorridos de verificación de campo.
+
+La información se produce en formato vectorial y cada elemento espacial está codificado conforme a las claves de interpretación listadas en el Diccionario de Datos de Uso del Suelo y Vegetación 2026, escala 1:250 000.
+
+El conjunto de datos incluye información sobre:
+Comunidades vegetales: tipos de vegetación organizados conforme al sistema de clasificación del INEGI.
+Condición de la vegetación: identifica si la vegetación conserva su condición primaria o presenta vegetación secundaria derivada de algún grado de alteración.
+Variantes de las comunidades vegetales: diferencia las comunidades de acuerdo con sus condiciones ecológicas, composición de especies y características visibles.
+Sistemas agrícolas: clasifica la agricultura según la disponibilidad de agua y la duración del ciclo de los cultivos.</abstract>
+<MD_DataIdentification_language>ES - Español.</MD_DataIdentification_language>
+<topicCategory>
+<principalTopic>  5. Medio ambiente: Recursos medio ambientales, protección y conservación. </principalTopic>
+<groupCategory>1. Grupo de datos de recursos naturales y clima: Subdivisión de la Infraestructura de Datos Espaciales de México que representan espacialmente la distribución y naturaleza de los recursos naturales que existen en el territorio nacional, así como la configuración de sus diversos climas. A través de ellos puede obtenerse información del estado, presión y respuesta de la interacción humana con su medio ambiente.</groupCategory>
+</topicCategory>
+<keyword>Cobertura Vegetal.</keyword>
+<type>5. Tema: La palabra clave que identifica un tema o materia particular.</type>
+<keyword>México.</keyword>
+<type>2. Lugar: La palabra clave identifica un lugar o ubicación cubierto por el conjunto de datos espaciales o producto.</type>
+<keyword>Ecosistemas vegetales.</keyword>
+<type>5. Tema: La palabra clave que identifica un tema o materia particular.</type>
+<keyword>Recursos naturales.</keyword>
+<type>5. Tema: La palabra clave que identifica un tema o materia particular.</type>
+<keyword>Cambio de cobertura.</keyword>
+<type>5. Tema: La palabra clave que identifica un tema o materia particular.</type>
+<keyword>Biodiversidad.</keyword>
+<type>5. Tema: La palabra clave que identifica un tema o materia particular.</type>
+<keyword>Información geoespacial.</keyword>
+<type>5. Tema: La palabra clave que identifica un tema o materia particular.</type>
+<thesaurusName>Ninguno.</thesaurusName>
+<edition>1a</edition>
+<presentationForm>  5. Mapa digital: Mapa representado en formato raster o vector.</presentationForm>
+<CI_OnlineResource>
+<CI_OnlineResource_linkage>https://www.inegi.org.mx/</CI_OnlineResource_linkage>
+<CI_OnlineResource_description>Sitio de consulta del Uso del Suelo y Vegetación del INEGI, donde la población puede acceder a mapas, datos geográficos y documentación sobre la distribución de la vegetación natural, las actividades agrícolas, pecuarias y forestales, así como otros usos del suelo en el territorio nacional.</CI_OnlineResource_description>
+</CI_OnlineResource>
+<maintenanceAndUpdateFrequency>11. Cada 5 años</maintenanceAndUpdateFrequency>
+<MD_DataIdentification_characterSet>  5. Utf16: Formato de Transferencia UCS de tamaño variable de 16-bit, basado en ISO/IEC 10646.</MD_DataIdentification_characterSet>
+<graphfilename> </graphfilename>
+<specuse>1. Uso interno (INEGI)
+El conjunto de datos se utiliza como insumo para la generación y actualización de información geográfica y ambiental del Instituto. Permite analizar la distribución de la vegetación y los usos del suelo, así como su relación con otras variables del territorio, como el clima, el relieve, los suelos y la geología. También apoya la elaboración de estudios, mapas y productos cartográficos especializados.
+
+2. Uso externo (nacional e internacional)
+La información está dirigida a dependencias gubernamentales, instituciones académicas, centros de investigación, organizaciones de la sociedad civil y empresas interesadas en el conocimiento y análisis del territorio. Se utiliza para apoyar la planeación territorial, el ordenamiento ecológico, la conservación de la biodiversidad y la evaluación de los cambios en la cobertura vegetal y los usos del suelo.
+
+Aplicaciones principales
+Estudios de deforestación, degradación y recuperación de ecosistemas.
+Planeación del desarrollo urbano y regional.
+Programas de conservación y restauración ambiental.
+Evaluaciones de impacto ambiental.
+Investigación científica sobre vegetación, biodiversidad y recursos naturales.
+Elaboración de atlas, diagnósticos ambientales e indicadores territoriales.
+
+Ejemplos de uso
+La información ha servido como insumo en proyectos nacionales relacionados con los inventarios de recursos forestales, manglares, humedales y los programas de ordenamiento ecológico y territorial. Asimismo, ha contribuido a iniciativas de cooperación internacional para la elaboración de mapas ecológicos regionales y al análisis de los cambios ambientales a escala nacional.</specuse>
+</MD_DataIdentification>
+<CI_Date>
+<Dates_Events>
+<date>2023-01-01</date>
+<dateType>3. Revisión: Identificador de la fecha que especifica cuando el recurso fue examinado o re-examinado y mejorado o corregido.</dateType>
+</Dates_Events>
+<Ad_Date>
+<date_creation>1980-01-01</date_creation>
+<date_begin></date_begin>
+<date_end></date_end>
+<inpname>Carta Climática escala 1:1,000,000 Serie I.</inpname>
+<date_creation>1980-01-01</date_creation>
+<date_begin></date_begin>
+<date_end></date_end>
+<inpname>Precipitación Total Anual 1:1,000,000 Serie I.</inpname>
+<date_creation>1983-01-01</date_creation>
+<date_begin></date_begin>
+<date_end></date_end>
+<inpname>Temperatura Media Anual 1:1,000,000 Serie I.</inpname>
+<date_creation>1984-01-01</date_creation>
+<date_begin></date_begin>
+<date_end></date_end>
+<inpname>Evapotranspiración y Déficit del Agua 1:1,000,000 Serie I.</inpname>
+<date_creation>1993-01-01</date_creation>
+<date_begin></date_begin>
+<date_end></date_end>
+<inpname>Carta Fisiográfica escala 1:1,000,000 Serie I.</inpname>
+<date_creation>1993-01-01</date_creation>
+<date_begin></date_begin>
+<date_end></date_end>
+<inpname>Efectos Climáticos Regionales de Noviembre-Abril escala 1:250,000 Serie I.</inpname>
+<date_creation>1998-01-01</date_creation>
+<date_begin></date_begin>
+<date_end></date_end>
+<inpname>Carta Topográfica 1:250,000 Serie II.</inpname>
+<date_creation>2002-01-01</date_creation>
+<date_begin></date_begin>
+<date_end></date_end>
+<inpname>Continuo Nacional Geológico. Escala 1: 250,000 Serie I.</inpname>
+<date_creation>2007-01-01</date_creation>
+<date_begin></date_begin>
+<date_end></date_end>
+<inpname>Carta Geológica escala 1:250,000 Serie I.</inpname>
+<date_creation>2007-01-01</date_creation>
+<date_begin></date_begin>
+<date_end></date_end>
+<inpname>Carta Edafológica 1:250,000 Serie II.</inpname>
+<date_creation>2008-01-01</date_creation>
+<date_begin></date_begin>
+<date_end></date_end>
+<inpname>Conjunto de datos vectoriales escala 1:1,000,000. Unidades climáticas.</inpname>
+<date_creation>2009-01-01</date_creation>
+<date_begin></date_begin>
+<date_end></date_end>
+<inpname>Carta Hidrológica de Aguas Subterráneas escala 1:250,000 Serie II.</inpname>
+<date_creation>2011-01-01</date_creation>
+<date_begin></date_begin>
+<date_end></date_end>
+<inpname>Carta Hidrológica de Aguas Superficiales escala 1:250,000 Serie II.</inpname>
+<date_creation>2013-01-01</date_creation>
+<date_begin></date_begin>
+<date_end></date_end>
+<inpname>Continuo de Elevaciones Mexicano 4.0.</inpname>
+<date_creation>2014-01-01</date_creation>
+<date_begin></date_begin>
+<date_end></date_end>
+<inpname>Carta de Uso del Suelo y Vegetación escala 1:250,000 Serie VI.</inpname>
+<date_creation>2018-01-01</date_creation>
+<date_begin></date_begin>
+<date_end></date_end>
+<inpname>Carta de Uso del Suelo y Vegetación escala 1:250,000 Serie VII.</inpname>
+<date_creation>2020-01-01</date_creation>
+<date_begin></date_begin>
+<date_end></date_end>
+<inpname>Distribución de los manglares en México en 2020, Capa Vectorial, mx_man20gw, Conjunto de datos. Geoportal del Sistema de Información sobre Biodiversidad. CONABIO 2020.</inpname>
+<date_creation>2020-01-01</date_creation>
+<date_begin></date_begin>
+<date_end></date_end>
+<inpname>Bases de datos del Inventario Nacional Forestal y de Suelos (INFyS). CONAFOR. Ciclo 2004-2009, Ciclo 2009- 2014 y Ciclos 2015- 2020.</inpname>
+<date_creation>2021-01-01</date_creation>
+<date_begin></date_begin>
+<date_end></date_end>
+<inpname>Conjunto de datos vectoriales de la Frontera Agrícola de México. Capa vectorial digital. SADER. Periodo 2019- 2021.</inpname>
+<date_creation>2023-01-01</date_creation>
+<date_begin></date_begin>
+<date_end></date_end>
+<inpname>Imágenes Satelitales Geomedianas Landsat 8 y 9.</inpname>
+</Ad_Date>
+</CI_Date>
+<CI_ResponsibleParty>
+<CI_ResponsibleParty_individualName>Mtro. J. Armando Aguiar Rodríguez.</CI_ResponsibleParty_individualName>
+<CI_ResponsibleParty_organisationName>Instituto Nacional de Estadística y Geografía - INEGI.</CI_ResponsibleParty_organisationName>
+<CI_ResponsibleParty_positionName>Director de Servicios de Información.</CI_ResponsibleParty_positionName>
+<CI_ResponsibleParty_voice>449 910 5300 Extensiones 31 5486 y 31 5920. Lada 800 111 4634.</CI_ResponsibleParty_voice>
+<CI_ResponsibleParty_facsimile></CI_ResponsibleParty_facsimile>
+<CI_ResponsibleParty_deliveryPoint>Avenida Héroe de Nacozari Sur 2301, Fraccionamiento Jardines del Parque, 20276, Aguascalientes, Aguascalientes, Aguascalientes, entre Calle INEGI, Avenida del Lago y Avenida Paseos de las Garzas.</CI_ResponsibleParty_deliveryPoint>
+<CI_ResponsibleParty_city>Aguascalientes.</CI_ResponsibleParty_city>
+<CI_ResponsibleParty_administrativeArea>Aguascalientes.</CI_ResponsibleParty_administrativeArea>
+<CI_ResponsibleParty_postalCode>20276</CI_ResponsibleParty_postalCode>
+<CI_ResponsibleParty_country>México.</CI_ResponsibleParty_country>
+<CI_ResponsibleParty_electronicMailAddress>atencion.usuarios@inegi.org.mx</CI_ResponsibleParty_electronicMailAddress>
+<CI_ResponsibleParty_linkage>https://www.inegi.org.mx/ </CI_ResponsibleParty_linkage>
+<CI_ResponsibleParty_role>  5. Distribuidor: Parte que distribuye el recurso.</CI_ResponsibleParty_role>
+</CI_ResponsibleParty>
+<geographicElement>
+<EX_GeographicBoundingBox>
+<westBoundLongitude>-119.0</westBoundLongitude>
+<eastBoundLongitude>-85.0</eastBoundLongitude>
+<southBoundLatitude>13.0</southBoundLatitude>
+<northBoundLatitude>32.0</northBoundLatitude>
+</EX_GeographicBoundingBox>
+<spatialRepresentationType>1. Vector: Los datos vectoriales se utilizan para representar datos espaciales.</spatialRepresentationType>
+</geographicElement>
+<MD_ReferenceSystem>
+<ReferenceHorizontalSystem>
+<geograph>
+<latres></latres>
+<longres></longres>
+<geogunit></geogunit>
+</geograph>
+<planar>
+<mapprojn>
+<lambertc>
+<lambertc_stdparll>17.5</lambertc_stdparll>
+<lambertc_stdparll>29.5</lambertc_stdparll>
+<lambertc_longcm>-102</lambertc_longcm>
+<lambertc_latprjo>12.0</lambertc_latprjo>
+<lambertc_feast>2500000.0</lambertc_feast>
+<lambertc_fnorth>0.0</lambertc_fnorth>
+</lambertc>
+<mercatort>
+<mercatort_sfctrmer> </mercatort_sfctrmer>
+<mercatort_longcm> </mercatort_longcm>
+<mercatort_latprjo> </mercatort_latprjo>
+<mercatort_feast> </mercatort_feast>
+<mercatort_fnorth> </mercatort_fnorth>
+</mercatort>
+<mercator>
+<mercator_stdparll> </mercator_stdparll>
+<mercator_sfec> </mercator_sfec>
+<mercator_longcm> </mercator_longcm>
+<mercator_feast> </mercator_feast>
+<mercator_fnorth> </mercator_fnorth>
+</mercator>
+<tme>
+<tme_sfctrmer> </tme_sfctrmer>
+<tme_longcm> </tme_longcm>
+<tme_latprjo> </tme_latprjo>
+<tme_feast> </tme_feast>
+<tme_fnorth> </tme_fnorth>
+</tme>
+<anoth_proj_def>
+</anoth_proj_def>
+</mapprojn>
+<gridcoordinatessystem>
+<utm>
+<utm_zone></utm_zone>
+<utm_sfctrmer></utm_sfctrmer>
+<utm_longcm></utm_longcm>
+<utm_latprjo></utm_latprjo>
+<utm_feast></utm_feast>
+<utm_fnorth></utm_fnorth>
+</utm>
+</gridcoordinatessystem>
+<local_planar>
+<local_planar_desc></local_planar_desc>
+<local_planar_geo_inf></local_planar_geo_inf>
+</local_planar>
+<planci>
+<plance>Par coordenado.</plance>
+<coord_repres>
+<absres>1.0</absres>
+<ordres>1.0</ordres>
+</coord_repres>
+<distance_and_bearing_repres>
+<distance_res></distance_res>
+<bearing_res></bearing_res>
+<bearing_uni></bearing_uni>
+<ref_bearing_dir></ref_bearing_dir>
+<ref_bearing_mer></ref_bearing_mer>
+</distance_and_bearing_repres>
+<plandu>Metros.</plandu>
+</planci>
+</planar>
+<local_coordinates>
+<local_desc></local_desc>
+<local_geo_inf></local_geo_inf>
+</local_coordinates>
+<geodetic>
+<horizdn>ITRF92 época 1988.0.</horizdn>
+<ellips>Sistema Geodésico de Referencia de 1980 (GRS80).</ellips>
+<semiaxis>6378137.0</semiaxis>
+<denflat>298.2572221</denflat>
+</geodetic>
+</ReferenceHorizontalSystem>
+<ReferenceVerticalSystem>
+<altsys>
+<altdatum></altdatum>
+<altres></altres>
+<altunits></altunits>
+<altenc> </altenc>
+</altsys>
+<depthsys>
+<depthdn></depthdn>
+<depthres></depthres>
+<depthdu></depthdu>
+<depthem> </depthem>
+</depthsys>
+</ReferenceVerticalSystem>
+</MD_ReferenceSystem>
+<DQ_DataQuality>
+<DQ_Scope>
+<level>  5. Conjunto de datos espaciales: Información aplicada al conjunto de datos espaciales.</level>
+</DQ_Scope>
+<report>
+<DQ_Completeness>
+<DQ_Completeness_evalqualsubname>
+<DQ_Completeness_nameOfMeasure></DQ_Completeness_nameOfMeasure>
+<DQ_Completeness_measureDescription></DQ_Completeness_measureDescription>
+<DQ_Completeness_result>
+<DQ_Completeness_DQ_QuantitativeResult>
+<DQ_Completeness_valueUnit></DQ_Completeness_valueUnit>
+<DQ_Completeness_value></DQ_Completeness_value></DQ_Completeness_DQ_QuantitativeResult>
+</DQ_Completeness_result>
+</DQ_Completeness_evalqualsubname>
+</DQ_Completeness>
+<DQ_LogicConsistency>
+<DQ_LogicConsistency_evalqualsubname>
+<DQ_LogicConsistency_nameOfMeasure></DQ_LogicConsistency_nameOfMeasure>
+<DQ_LogicConsistency_measureDescription></DQ_LogicConsistency_measureDescription>
+<DQ_LogicConsistency_result>
+<DQ_LogicConsistency_DQ_QuantitativeResult>
+<DQ_LogicConsistency_valueUnit></DQ_LogicConsistency_valueUnit>
+<DQ_LogicConsistency_value></DQ_LogicConsistency_value></DQ_LogicConsistency_DQ_QuantitativeResult>
+</DQ_LogicConsistency_result>
+</DQ_LogicConsistency_evalqualsubname>
+</DQ_LogicConsistency>
+<PositionalAccuracy>
+<PositionalAccuracy_evalqualsubname>
+<PositionalAccuracy_nameOfMeasure></PositionalAccuracy_nameOfMeasure>
+<PositionalAccuracy_measureDescription></PositionalAccuracy_measureDescription>
+<PositionalAccuracy_result>
+<PositionalAccuracy_DQ_QuantitativeResult>
+<PositionalAccuracy_valueUnit></PositionalAccuracy_valueUnit>
+<PositionalAccuracy_value></PositionalAccuracy_value></PositionalAccuracy_DQ_QuantitativeResult>
+</PositionalAccuracy_result>
+</PositionalAccuracy_evalqualsubname>
+</PositionalAccuracy>
+<TemporalAccuracy>
+<TemporalAccuracy_evalqualsubname>
+<TemporalAccuracy_nameOfMeasure></TemporalAccuracy_nameOfMeasure>
+<TemporalAccuracy_measureDescription></TemporalAccuracy_measureDescription>
+<TemporalAccuracy_result>
+<TemporalAccuracy_DQ_QuantitativeResult>
+<TemporalAccuracy_valueUnit></TemporalAccuracy_valueUnit>
+<TemporalAccuracy_value></TemporalAccuracy_value></TemporalAccuracy_DQ_QuantitativeResult>
+</TemporalAccuracy_result>
+</TemporalAccuracy_evalqualsubname>
+</TemporalAccuracy>
+<ThematicAccuracy>
+<ThematicAccuracy_evalqualsubname>Corrección de clasificación.
+<ThematicAccuracy_nameOfMeasure>Inspección por muestreo de aceptación. Basado en la ISO 2859</ThematicAccuracy_nameOfMeasure>
+<ThematicAccuracy_nameOfMeasure>Evaluación de la exactitud temática. Basado en la ISO 19157</ThematicAccuracy_nameOfMeasure>
+<ThematicAccuracy_measureDescription>a) Durante la etapa de edición se aplicó pruebas de calidad de manera programada para asegurar el control de calidad de edición de los componentes geométricos y la exactitud temática en la aplicación de la metodología de interpretación de unidades de vegetación y uso del suelo.
+Para este fin se aplicó la ISO 2859 con un plan de muestreo normal y tolerancia de 5%, adaptada como herramienta de seguimiento y control del proceso de actualización, vinculado al esquema de supervisión y como reforzamiento de las funciones de asesoría y retroalimentación del trabajo de los especialistas.
+Características de la evaluación a nivel de proceso:
+1. Ámbito de evaluación: avances mensuales de edición, el área de trabajo se define por cuadrantes geográficos en formato tile, generados a partir del seccionamiento del conjunto nacional de información de uso del suelo y vegetación.
+2. Tipo de inspección: normal
+3. Tipo de muestreo: aleatorio con remuestreo
+4. Tamaño de la muestra: variable, equivalente al 5% del número acumulativo de polígonos por entrega secuencial, con tamaño de muestra definido según estándar de la ISO 2859.
+5. Explicación: se evalúan el cumplimiento de los criterios de edición e interpretación por medio de estas pruebas bajo valores de tolerancia de error máximo (número de polígonos mal etiquetados/editados) definido por tamaño de muestra según estándar de la ISO 2859
+6.Nombre del indicador: Indicador de calidad de edición temática
+7.Indicador: Número de polígonos aceptados contra polígonos rechazados según tamaño de muestra
+8.Nivel de conformidad de calidad: tolerancia máxima de error del 5%
+9.Datos de referencia: ISO 2859
+10.Sin código de identificador de la prueba
+11.Fecha de evaluación: a lo largo del periodo de edición, para serie VIII es de julio de 2024 a junio de 2026.
+12.Encargado de la evaluación: equipo nacional de supervisores de uso del suelo y vegetación
+b) El tamaño de muestra se determinó con base en el número de polígonos por revisar y la extracción de la muestra se basa en un razonamiento estadístico que considera que los errores en la asignación de la clave de los polígonos se distribuyen de manera aleatoria, que una muestra es lo suficientemente grande que permite inferir la calidad del bloque de polígonos completo y que duplicar el tamaño del lote no exige duplicar la muestra para tener el mismo nivel de confianza.
+c) Se revisaron los polígonos elegidos aleatoriamente y con base en el tamaño mínimo de aceptación o de rechazo se acepta o se regresan al especialista de polígonos. El tamaño se definió con base en el nivel de calidad aceptable que es una decisión de gestión del riesgo. El nivel de calidad aceptable se refiere al máximo porcentaje promedio de unidades no conformes que se considera aceptable en el proceso de fotointerpretación. La ISO 2859 contempla curvas de operación características que se traducen en tablas que facilita el proceso de inspección por muestreo.
+d) La revisión de los polígonos se realizó de manera iterativa hasta alcanzar el nivel de calidad aceptable. Esto se aplicó de manera sistemática con los primeros avances mensuales hasta la liberación final de tile/bloque, sin límite en el número de evaluaciones durante la edición.
+e) La revisión se hizo de manera paulatina hasta alcanzar la superficie total de cada cuadrícula (tile) que se compone de 5,000 por 5,000 pixeles (22,500km2).
+f) Se calculó el porcentaje promedio de confiabilidad de la revisión (CR) dividiendo el número de polígonos aceptados o identificados como correctos (pa) por el revisor entre el número de polígonos de la muestra (n) y multiplicados por 100. [CR=((pa/n) x 100)
+La exactitud temática es uno de los elementos de evaluación que se contemplan en la ISO 19157 y en esta se mide si cada polígono fue clasificado en la categoría correcta con base en el proceso de fotointerpretación. En el procedimiento de evaluación se siguieron los pasos:
+a) Se determinó un tamaño de muestra de 1500 polígonos con base en Dixon y Leach (1977) y la ISO 19157 (2013). La determinación del tamaño de muestra tomó en consideración un margen de error de 2.5% para un valor de probabilidad de 85% (p=0.05) y un nivel de confianza de 95%.
+b) Se realizó una estratificación con base en la superficie de las categorías de Uso del Suelo y Vegetación.
+c) Se eligieron los polígonos correspondientes de manera aleatoria al interior de cada estrato
+d) Se revisaron los polígonos por cinco de los supervisores, apoyándose en los mismos insumos de fotointerpretación y haciendo uso de las imágenes de muy alta resolución.
+e) Se generó una matriz de confusión con los resultados de la revisión y con esta matriz se obtuvieron los estadígrafos Exactitud Total, Exactitud del Productor y Exactitud del Usuario.</ThematicAccuracy_measureDescription>
+<ThematicAccuracy_result>
+<ThematicAccuracy_DQ_QuantitativeResult>
+<ThematicAccuracy_valueUnit>Porcentaje.</ThematicAccuracy_valueUnit>
+<ThematicAccuracy_value>85.6%</ThematicAccuracy_value>
+</ThematicAccuracy_DQ_QuantitativeResult>
+</ThematicAccuracy_result>
+<ThematicAccuracy_result>
+<ThematicAccuracy_DQ_QuantitativeResult>
+<ThematicAccuracy_valueUnit>Porcentaje.</ThematicAccuracy_valueUnit>
+<ThematicAccuracy_value></ThematicAccuracy_value>
+</ThematicAccuracy_DQ_QuantitativeResult>
+</ThematicAccuracy_result>
+</ThematicAccuracy_evalqualsubname>
+</ThematicAccuracy>
+</report>
+<LI_Lineage>
+<statement>El Conjunto de datos vectoriales de Uso del Suelo y Vegetación Escala 1:250 000 Serie VIII. Capa unión, se elaboró a partir de la actualización de la Serie VII. Para ello se utilizaron imágenes
+satelitales Landsat 8 y 9 procesadas especialmente para facilitar la identificación de cambios en la cobertura terrestre, así como información obtenida mediante verificaciones en campo y la identificación en laboratorio de especies vegetales recolectadas durante los trabajos de campo.
+
+Los conjuntos de datos generados para cada región del país se integraron para conformar una cobertura continua de todo el territorio nacional, incluyendo el territorio insular.
+
+Durante este proceso se aplicaron controles de calidad y validaciones espaciales para asegurar que la información mantuviera una clasificación uniforme, que los límites entre áreas fueran consistentes y que los datos se integraran sin interrupciones en todo el país.</statement>
+<LI_ProcessStep>
+<LI_ProcessStep_description>1. Compilación, análisis y actualización preliminar
+
+Se compilaron y analizaron los insumos cartográficos correspondientes por área operativa. Para ello, el territorio nacional se segmentó en bloques que agrupan conjuntos de datos a escala 1:250 000.
+
+El insumo base consistió en la información vectorial de Uso del Suelo y Vegetación Serie VII, empleando como referencia principal la interpretación de geomedianas de imágenes de satélite Landsat 8 y 9. Asimismo, se efectuó un análisis de contexto geográfico y ecológico mediante el examen de variables ambientales y antropogénicas, apoyado en el siguiente material de referencia:
+
+- Factores biofísicos: Cartografía digital de topografía, fisiografía, climatología y geología.
+- Dinámicas antropogénicas: Datos de actividades humanas que inducen cambios en la cobertura del suelo, tales como fronteras agrícolas, expansión urbana y perturbaciones por actividades forestales o agropecuarias.
+- Revisión documental: Bibliografía especializada sobre la vegetación de la región o zonas análogas.
+
+Como resultado de este análisis integral, se generó la actualización preliminar de cada bloque mediante la incorporación, eliminación o modificación de polígonos, así como el ajuste de su clasificación y atributos.
+
+Finalmente, se definieron los sitios de verificación y los itinerarios metodológicos que estructuraron el programa de trabajo de campo.</LI_ProcessStep_description>
+<LI_ProcessStep_description>2. Verificación en campo
+
+Esta fase tuvo como objetivo recabar evidencias directas para validar o rectificar la cartografía preliminar. El levantamiento se ejecutó mediante dos esquemas de muestreo sobre rutas preestablecidas:
+
+- Sitios de verificación dirigidos: Localidades seleccionadas de manera prioritaria en gabinete, donde se realizó una evaluación detallada mediante observación directa para identificar coberturas vegetales y sistemas de producción (agrícola, pecuario, forestal, entre otros). En estos puntos se capturó información cualitativa local sobre fitonimia (nombres comunes), usos regionales de las especies, tipología de cultivos, así como dinámicas de manejo y actividades primarias.
+- Puntos de observación aleatorios: Sitios distribuidos al azar sobre los trayectos para robustecer los datos de los sitios dirigidos. En ellos se registró la clave taxonómica o de uso del suelo observada junto con variables del entorno inmediato, respaldando los registros mediante fotografías georreferenciadas.
+
+Durante los recorridos se integraron dos componentes técnicos fundamentales:
+1. Caracterización ecológica: Análisis de la interacción de factores biofísicos (geología, edafología, relieve, fisiografía y variables climáticas) que configuran las unidades ecológicas locales.
+2. Colecta botánica: Recolección de ejemplares de especies clave de las comunidades vegetales y de aquellas representativas de etapas sucesionales asociadas a perturbaciones naturales o antropogénicas.
+
+El consolidado de datos de campo, testimonios locales, registros botánicos y material fotográfico conformó el sustento técnico para la corrección definitiva de la capa vectorial preliminar. Las actividades se ejecutaron disponiendo de los insumos, herramientas y equipamiento especializado necesarios.</LI_ProcessStep_description>
+<LI_ProcessStep_description>3. Actualización de la información poligonal y creación de capas
+
+Una vez concluidos los trabajos de campo, se procedió a integrar la información obtenida en campo y reinterpretar la cartografía preliminar bajo las siguientes vertientes metodológicas:
+- Análisis florístico y vegetación: Los ejemplares botánicos recolectados se procesaron para su identificación taxonómica y generación del listado florístico oficial. La correlación entre este listado y los sitios de verificación permitió determinar de manera definitiva los tipos de vegetación y su condición sucesional, confrontando y corroborando las signaturas espectrales observadas en las imágenes de satélite.
+- Componente agrícola: Los datos recabados en campo y la identificación de las muestras de cultivos sirvieron de insumo para ajustar el uso del suelo agrícola.
+
+Criterios de edición cartográfica y fotointerpretación
+El proceso de reinterpretación e integración de datos derivó en la edición geométrica definitiva de los polígonos y la actualización de su base de atributos por cada bloque digital. Los trabajos de
+fotointerpretación de imágenes se ejecutaron a una escala visual de 1:50,000, aplicando una Unidad Mínima Cartografiable (UMC) de 10 hectáreas tanto para las clases de agricultura como para las de vegetación.
+
+Compatibilidad entre series
+Para garantizar la comparabilidad histórica de la información entre la Serie VIII y las series precedentes, se reestructuró la codificación de las clases de vegetación y usos agropecuarios, identificando y resolviendo las discrepancias temáticas detectadas en las capas adyacentes o previas.</LI_ProcessStep_description>
+<LI_ProcessStep_description>4. Homogeneización geográfica y control de continuidad
+
+Una vez rectificada la clasificación de los polígonos y concluidos los controles de calidad iniciales, se ejecuta un procedimiento de empalme topológico denominado ligues, el cual consiste en suprimir las líneas divisorias entre cuadrantes (tiles) y fusionar las geometrías fragmentadas para garantizar la continuidad espacial del continuo nacional.
+
+Este proceso de comparación y ajuste con bloques adyacentes se desarrolla en dos fases (interna por bloque y externa entre colindancias) mediante la verificación de dos componentes críticos: por un lado, la continuidad espacial, subdividida en los rubros geométrico (exactitud posicional de contornos y líneas), de clasificación (grandes tipos de cobertura) y de atributos descriptivos (como el estado de vegetación secundaria). Por el otro, la continuidad estructural, que valida rigurosamente la arquitectura de la base de datos (nombre, tipo,
+longitud y orden de los campos).
+
+Finalmente, el proceso asegura la consistencia conceptual y geométrica general, resolviendo cualquier discrepancia limítrofe y homologando las relaciones jerárquicas del diseño en sus niveles ecológico-florístico-fisonómico, agrícola-pecuario-forestal y de datos complementarios.</LI_ProcessStep_description>
+<LI_ProcessStep_description>5. Generación del conjunto poligonal base
+
+La construcción del Conjunto Poligonal Base (CPB) consistió en el ensamble de las geometrías en las colindancias de los conjuntos de datos para consolidar la cobertura continua del territorio nacional. La correspondencia absoluta de la información se garantizó mediante la validación cruzada de seis campos de atributos específicos cuyos valores configuran las claves nemotécnicas de la Serie VIII; ante cualquier inconsistencia en al menos uno de estos seis indicadores en los límites de los mapas, se procedió al análisis y rectificación de la discrepancia temática y geométrica.
+
+Durante el proceso de incorporación al Continuo Nacional, se implementaron rutinas automatizadas de validación topográfica y consistencia lógica.
+
+Todo el proceso de edición vectorial se gestionó mediante el formato de Geodatabase, cuya arquitectura tecnológica permite preservar la integridad morfológica (perímetro y área) de las unidades temáticas. Finalmente, los bloques liberados se incorporaron al Continuo Nacional de la Serie VIII y fueron transferidos al Departamento de Procesamiento de Datos para su validación institucional final.</LI_ProcessStep_description>
+<LI_ProcessStep_description>6. Generación de capas complementarias de información
+
+Con el propósito de concentrar y disponer los insumos cartográficos de manera estructurada para el análisis de los especialistas, se diseñó una Geodatabase (GDB) institucional. Esta base de datos geoespacial consolidó las coberturas temáticas complementarias, organizadas en cuatro clases de entidad geográfica (Feature Classes) bajo la siguiente arquitectura lógica:
+Clase de entidad lineal (Polyline Feature Class): Contiene las capas vectoriales asociadas a variables y
+elementos de importancia ecológica.
+Clases de entidad puntual (Point Feature Classes): Estructuradas en tres componentes independientes para
+optimizar las consultas espaciales:
+-Componente Agrícola: Registra la ubicación y distribución de cultivos agrícolas específicos.
+-Componente Botánico: Almacena las coordenadas y registros de especies vegetales identificadas.
+-Componente Temático General: Integra las demás capas complementarias restantes del diseño conceptual de la Serie VIII.
+
+Esta organización de la información en una base de datos integrada optimizó los tiempos de procesamiento y contribuyó a mantener la consistencia e integridad de los datos temáticos durante las fases de edición y actualización cartográfica.
+</LI_ProcessStep_description>
+<LI_ProcessStep_description>7. Tecnología utilizada
+
+Hardware: Computadora Personal con Procesador Intel(R) Core(TM) Ultra 9 285 (2.50 GHz) RAM 64.0 GB
+Software: Windows 11 Enterprise, ArcGIS Desktop 10.8.1</LI_ProcessStep_description>
+<LI_ProcessStep_description>8. Controles de calidad
+
+1. Criterio: Consistencia lógica.
+1.1 Subcriterio: Consistencia conceptual.
+2. Ámbito de la revisión: El control se aplica al Conjunto nacional base -capa unión- a través del diseño, definición de valores de dominio, restricciones de valores y reglas topológicas dentro de un formato de GDB de ArcGIS. Para este fin la información del conjunto de datos se modela y coteja con el Diccionario de Datos de Uso del Suelo y Vegetación 2026, así como con el sistema de clasificación documentado en la Guía de Interpretación de Uso del Suelo.
+Descripción del control de calidad: Mediante el uso de herramientas de ArcGIS, se establecen los valores válidos por dominio, las restricciones y la subordinación de cada atributo. De este modo, el diseño de la GDB se constituye como el eje del control operativo.
+3. Tipo de inspección: Completa.
+4. Tipo de muestreo, tamaño de la muestra y porcentaje de la muestra:
+5. Explicación de la revisión: Se evalúa la consistencia temática de los valores por dominio, así como la coherencia y el cumplimiento de las restricciones de valor derivadas de la relación jerárquica entre los atributos de cada objeto.
+6. Resultado: 100% de cumplimiento obligado del modelo conceptual.
+7. Nivel de conformidad de calidad.
+8. Datos de referencia: Diccionario de Datos de Uso del Suelo y Vegetación 2026
+9. Fecha o periodo de realización (O): 2024-2026
+10. Evaluador (O): Departamento de Vegetación y Uso del Suelo
+11. Observaciones: Ninguna
+
+ 
+1.2 Subcriterio: Consistencia topológica.
+2. Ámbito de la revisión: La validación topológica se aplica al conjunto nacional -capa unión- en su totalidad desde el principio del proceso de edición y actualización y se corrobora al final. La validación topológica se implementó mediante herramientas de ArcGIS, aplicando los criterios de empalme topológico.
+Descripción del control de calidad: La revisión topológica se realiza mediante el uso de herramientas de ArcGIS. Se aplican las reglas topológicas de no sobreposición de polígonos y de no vacíos.
+3. Tipo de inspección: Completa.
+4. Tipo de muestreo, tamaño de la muestra y porcentaje de la muestra:
+5. Explicación de la revisión: El proceso garantiza la cobertura nacional completa y previene errores de omisión, desplazamientos o sobreposiciones.
+6. Resultado: 100% de cumplimiento obligado de las reglas topológicas.
+7. Nivel de conformidad de calidad.
+8. Datos de referencia: No se aplica
+9. Fecha o periodo de realización: 15 de julio 2026
+10. Evaluador: Departamento de Vegetación y Uso del Suelo; Departamento de Recursos Naturales y Medio Ambiente y Departamento de Información Temática
+11. Observaciones: Ninguna
+ 
+1.3 Subcriterio: Consistencia de formato.
+2. Ámbito de la revisión: Se verifica la estructura de la tabla de atributos con el Diccionario de Datos de Uso del Suelo y Vegetación 2026.
+Descripción del control de calidad: La estructura de la GDB está diseñada en total conformidad con las especificaciones del Diccionario de Datos de Uso del Suelo y Vegetación 2026.
+3. Tipo de inspección: Completa.
+4. Tipo de muestreo, tamaño de la muestra y porcentaje de la muestra:
+5. Explicación de la revisión: Se coteja que el formato de la GDB coincida con las especificaciones técnicas del Diccionario de Datos de Uso del Suelo y Vegetación 2026; en caso de haber discrepancias, este se ajusta. La revisión se aplica en 2 etapas. La primera en el diseño de la GDB y su aplicación durante la edición. La segunda etapa se realiza durante el ensamblaje del continuo nacional, ambas etapas se realizan por el área responsable de la edición. La validación final es realizada por el departamento de Procesamiento de Datos de la Subdirección de Análisis, Procesamiento y Modelado.
+6. Resultado: 100% de cumplimiento obligado de la estructura.
+8. Datos de referencia: Diccionario de Datos de Uso del Suelo y Vegetación 2026.
+7. Nivel de conformidad de calidad.
+9. Fecha o periodo de realización: 2024-2026.
+10. Evaluador: Departamento de Vegetación y Uso del Suelo; Departamento de Recursos Naturales y Medio Ambiente y Departamento de Información Temática
+11. Observaciones: Ninguna
+ 
+1.4 Subcriterio: Consistencia de dominio.
+2. Ámbito de la revisión: Se verifica que los valores de dominio cumplan con lo estipulado en el Diccionario de Datos de Uso del Suelo y Vegetación 2026.
+Descripción del control de calidad: Se diseña la GDB definiendo los dominios y valores válidos para cada atributo, garantizando su cumplimiento durante el proceso de edición. Posteriormente, se valida que los registros del conjunto de datos se apeguen estrictamente a las especificaciones conceptuales establecidas.
+3. Tipo de inspección: Completa.
+4. Tipo de muestreo, tamaño de la muestra y porcentaje de la muestra:
+5. Explicación de la revisión: Se corrobora que todos los valores de dominio sean válidos.
+6. Resultado: 100% de cumplimiento obligado de los valores de dominio.
+7. Nivel de conformidad de calidad.
+8. Datos de referencia: Diccionario de Datos de Uso del Suelo y Vegetación 2026.
+9. Fecha o periodo de realización: 2024-2026
+10. Evaluador: Departamento de Vegetación y Uso del Suelo; Departamento de Recursos Naturales y Medio Ambiente y Departamento de Información Temática
+11. Observaciones: Ninguna
+ 
+1. Criterio: Exactitud temática
+1.1 Subcriterio: Corrección de la clasificación.
+2. Ámbito de la revisión: Prueba 1. Inspección por muestreo de aceptación. Basado en la ISO 2859. Se aplica sobre el producto final Conjunto De Datos Vectoriales De Uso Del Suelo y Vegetación Escala 1:250 000, SERIE VIII. Capa Unión.
+Descripción del control de calidad:
+a) Conforme a la ISO 2859, se seleccionó un plan de muestreo normal ya que esta actividad se vinculó a un esquema de supervisión sobre el trabajo de fotointerpretación que realizan los especialistas de Uso del Suelo y Vegetación y el nivel normal implica un proceso de retroalimentación constante entre el supervisor y el analista.
+b) El tamaño de muestra se determinó con base en el número de polígonos por revisar y la extracción de la muestra se basa en un razonamiento estadístico que considera que los errores en la asignación de la clave de los polígonos se distribuyen de manera aleatoria, que una muestra es lo suficientemente grande que permite inferir la calidad del bloque de polígonos completo y que duplicar el tamaño del lote no exige duplicar la muestra para tener el mismo nivel de confianza.
+c) Se revisaron los polígonos elegidos aleatoriamente y con base en el tamaño mínimo de aceptación o de rechazo se acepta o se regresan al especialista de polígonos. El tamaño se definió con base en el nivel de calidad aceptable que es una decisión de gestión del riesgo. El nivel de calidad aceptable se refiere al máximo porcentaje promedio de unidades no conformes que se considera aceptable en el proceso de fotointerpretación. La ISO 2859 contempla curvas de operación características que se traducen en tablas que facilita el proceso de inspección por muestreo.
+d) La revisión de los polígonos se realizó de manera iterativa hasta alcanzar el nivel de calidad aceptable. Esto sucedió en la primera o hasta la décima revisión.
+e) La revisión se hizo de manera paulatina hasta alcanzar la superficie total de cada cuadrícula (tile) que se compone de 5,000 por 5,000 pixeles.
+f) Se calculó el porcentaje promedio de confiabilidad de la revisión (CR) dividiendo el número de polígonos aceptados o identificados como correctos (pa) por el revisor entre el número de polígonos de la muestra (n) y multiplicados por 100. [CR=((pa/n) x 100)
+3. Tipo de inspección: Muestral.
+4. Tipo de muestreo: Aleatorio estratificado
+  4.1 Tamaño de la muestra: Fue variable en cada revisión según avances entregados y tamaño final de tile, conforme a la tabla de la ISO 2859.
+  4.2 Porcentaje de la muestra: 5%
+5. Explicación de la revisión: Quincenalmente, el especialista entregaba un lote de polígonos al supervisor para su revisión conforme a la norma ISO 2859. Con base en esta, el supervisor determinaba el tamaño de la muestra y evaluaba los criterios e insumos de fotointerpretación. Dependiendo del Nivel de Calidad Aceptable (AQL), el lote se aceptaba o rechazaba de manera iterativa hasta la liberación final de la carga de trabajo, requiriendo entre una y quince revisiones por área.
+6. Resultado: Esfuerzo de control de calidad del proceso de edición: 658 Validaciones a 1,730,169 Polígonos procesados correspondientes a 144 Tiles del país. La carga de trabajo se liberó con un nivel de confiabilidad promedio de todas las revisiones 96.2%
+7. Nivel de conformidad de calidad.
+8. Datos de referencia: Imágenes Geomedianas Landsat 8 y 9 año 2023, Diccionario de Datos de Uso del Suelo y Vegetación 2026. escala 1:250 000, Servicio de imágenes One Atlas.
+9. Fecha o periodo de realización: 2024-2026
+10. Evaluador: Departamento de Vegetación y Uso del Suelo; Departamento de Recursos Naturales y Medio Ambiente y Departamento de Información Temática
+11. Observaciones: Ninguna
+</LI_ProcessStep_description>
+</LI_ProcessStep>
+<LI_Source>
+<LI_Source_description>Conjunto de Datos Vectoriales de Uso del Suelo y Vegetación Escala 1:250 000 Serie VII (Conjunto Nacional). Fuente: INEGI 2018.</LI_Source_description>
+<LI_Source_description>Conjunto de Datos Vectoriales de la Carta Topográfica Escala 1:250 000, SERIE III. Fuente: INEGI 1997.</LI_Source_description>
+<LI_Source_description>Conjunto de Datos Vectoriales Edafológicos Escala 1:250 000 SERIE II. Fuente: INEGI 2007.</LI_Source_description>
+<LI_Source_description>Continuo Nacional Geológico Escala 1:250 000. Fuente: INEGI 2002.</LI_Source_description>
+<LI_Source_description>Continuo Nacional Fisiográfico Escala 1:1 000 000. Fuente: INEGI 2002.</LI_Source_description>
+<LI_Source_description>Imágenes Geomedianas derivadas de la constelación Landsat 8 y 9 año base 2023 por Técnicas de Procesamiento de Recursos Naturales. Fuente INEGI 2023.
+</LI_Source_description>
+</LI_Source>
+</LI_Lineage>
+</DQ_DataQuality>
+<Attributes>
+<schemaAscii>Los rasgos geográficos representados se definen como entidades con un componente de representación geométrica y un componente con atributos que los
+describen. Se le asocia un nombre con el fin de distinguirla de otras entidades (ejemplo: carretera, presa, línea de transmisión, eje estructural, área agrícola, etc.). Las entidades están descritas en los Diccionarios de Datos, de acuerdo con el tema y la escala.
+</schemaAscii>
+<entity_detail>El Diccionario de datos de Uso del Suelo y Vegetación 2026. Escala 1:250 000., contiene una descripción completa de las entidades y atributos representados.
+
+El Diccionario de datos de Uso del Suelo y Vegetación. Escala 1:250 000. Versión 3, contiene una descripción completa de las entidades y atributos representados. Disponible en
+https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/nueva_estruc/70 2825063443.pdf
+
+El Diccionario de datos de uso del suelo y vegetación. (Vectorial). Esc. 1: 1 000 000. Sistema Nacional de Información Geográfica. Disponible en
+https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/historicos/2104/702825222925/702825222925_1.pdf
+
+El Diccionario de datos de uso del suelo y vegetación. (Alfanumérico). Sistema Nacional de Información Geográfica. Disponible en
+https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/historicos/2104/702825223960/702825223960_1.pdf
+</entity_detail>
+</Attributes>
+<MD_Distribution>
+<accessConstraints></accessConstraints>
+<useConstraints></useConstraints>
+<otherConstraints></otherConstraints>
+<MD_Format>
+<name>ShapeFile (.shp)</name>
+<version>No Aplica.</version>
+</MD_Format>
+</MD_Distribution>
+<Inf_Metadata>
+<metadataStandardName>ISO 19115 Información Geográfica - Metadatos (Norma Técnica para Metadatos).</metadataStandardName>
+<metadataStandardVersion>2003 (1.0).</metadataStandardVersion>
+<Inf_Metadata_language>ES - Español.</Inf_Metadata_language>
+<CI_ResponsibleParty>
+<Inf_Metadata_CI_ResponsibleParty_individualName>Lic. Rafael Arrioja Urzúa.</Inf_Metadata_CI_ResponsibleParty_individualName>
+<Inf_Metadata_CI_ResponsibleParty_organisationName>Instituto Nacional de Estadística y Geografía - INEGI.</Inf_Metadata_CI_ResponsibleParty_organisationName>
+<Inf_Metadata_CI_ResponsibleParty_positionName>Jefe del Departamento de Administración de Metadatos.</Inf_Metadata_CI_ResponsibleParty_positionName>
+<Inf_Metadata_CI_ResponsibleParty_voice>449 910 5300. Extensiones 31 1750 y 31 5631.</Inf_Metadata_CI_ResponsibleParty_voice>
+<Inf_Metadata_CI_ResponsibleParty_facsimile></Inf_Metadata_CI_ResponsibleParty_facsimile>
+<Inf_Metadata_CI_ResponsibleParty_deliveryPoint>Avenida Héroe de Nacozari Sur 2301, Fraccionamiento Jardines del Parque, 20276, Aguascalientes, Aguascalientes, Aguascalientes, entre Calle INEGI, Avenida del Lago y Avenida Paseos de las Garzas.</Inf_Metadata_CI_ResponsibleParty_deliveryPoint>
+<Inf_Metadata_CI_ResponsibleParty_city>Aguascalientes.</Inf_Metadata_CI_ResponsibleParty_city>
+<Inf_Metadata_CI_ResponsibleParty_administrativeArea>Aguascalientes.</Inf_Metadata_CI_ResponsibleParty_administrativeArea>
+<Inf_Metadata_CI_ResponsibleParty_postalCode>20276</Inf_Metadata_CI_ResponsibleParty_postalCode>
+<Inf_Metadata_CI_ResponsibleParty_country>México.</Inf_Metadata_CI_ResponsibleParty_country>
+<Inf_Metadata_CI_ResponsibleParty_electronicMailAddress>rafael.arrioja@inegi.org.mx</Inf_Metadata_CI_ResponsibleParty_electronicMailAddress>
+<Inf_Metadata_CI_ResponsibleParty_role>  7. Punto de contacto: Parte que puede ser contactada para informarse sobre el recurso o adquisición del mismo.</Inf_Metadata_CI_ResponsibleParty_role>
+</CI_ResponsibleParty>
+<dateStamp>2026-09-11</dateStamp>
+<Inf_Metadata_characterSet>  5. Utf16: Formato de Transferencia UCS de tamaño variable de 16-bit, basado en ISO/IEC 10646.</Inf_Metadata_characterSet>
+</Inf_Metadata>
+</Metadata>

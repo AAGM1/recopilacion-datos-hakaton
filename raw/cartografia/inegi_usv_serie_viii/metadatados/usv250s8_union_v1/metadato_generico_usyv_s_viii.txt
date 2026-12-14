@@ -1,0 +1,27 @@
+Title: Conjunto de datos vectoriales de Uso del Suelo y Vegetación. Escala 1:250 000. Serie VIII. Capa unión.
+
+Description:
+
+Es el producto que muestra la distribución y extensión de los tipos de vegetación y los usos del suelo presentes en el territorio nacional. La información permite identificar y analizar los cambios ocurridos en la cobertura vegetal y en las actividades agropecuarias a lo largo del tiempo en México.
+
+Nota: Registro en trámite ante el Instituto Nacional del Derecho de Autor.
+
+Modified: 2026-11-30
+
+Publisher: Instituto Nacional de Estadística y Geografía, INEGI
+
+Mbox: atención.usuarios@inegi.org.mx
+
+License: https://www.inegi.org.mx/inegi/terminos.html 
+
+DataDictionary: https://www.inegi.org.mx/temas/usosuelo/#documentacion
+
+Keyword: "México", "Cobertura Vegetal", "Ecosistemas vegetales", "Cambio de cobertura", "Biodiversidad", "Recursos naturales", "Información geoespacial".
+
+ContactPoint: Mtro. J. Armando Aguiar Rodríguez, 800 111 4634
+
+Temporal: 2023
+
+Spatial: Estados Unidos Mexicanos
+
+AccrualPeriodicity: Quinquenal
