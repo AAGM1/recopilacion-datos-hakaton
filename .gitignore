@@ -227,3 +227,5 @@ __marimo__/
 *credentials*.csv
 *accessKeys*.csv
 demo/
+
+raw/suelos/inegi_edafologia_serie_ii/
