@@ -78,3 +78,25 @@ Agua que necesita cada cultivo en su ciclo (mínima y máxima, en mm) y duració
 - SIAP / SADER: Cierre de la producción agrícola por municipio.
 - FAO Land & Water: requerimientos de agua de los cultivos.
 - INEGI: claves geoestadísticas municipales.
+
+
+## suelo_temporal_morelos.csv
+
+Una fila por municipio (36). Generado con `scripts/construir_suelo.py` a partir de INEGI Edafología 1:250k Serie II (no incluida en el repo por tamaño), USV Serie VIII y Marco Geoestadístico 2025. Superficies medidas en Albers de igual área.
+
+| Columna | Descripción |
+|---|---|
+| cvegeo | Clave municipal INEGI (texto, 5 dígitos) |
+| municipio | Nombre del Marco Geoestadístico 2025 |
+| mascara | `temporal` (solo agricultura de temporal, Serie VIII) o `municipio completo` (cuando hay < 10 ha de temporal; solo Jiutepec) |
+| ha_temporal | Hectáreas de agricultura de temporal en el municipio |
+| suelo_1..3, pct_suelo_1..3 | Tres grupos de suelo principales y su % (asociaciones repartidas 60/25/15 o 70/30) |
+| pct_textura_fina/media/gruesa | % por clase textural del suelo dominante |
+| pct_grueso | % arenosol, regosol o textura gruesa |
+| pct_somero | % leptosol, durisol o calificador lítico/epiléptico/paralítico (roca a ≤ 50 cm) |
+| pct_grueso_o_somero | Unión de los dos anteriores (clases excluyentes) |
+| pct_pedregoso | % con fase rúdica (piedras o gravas) |
+| predominio_suelo_grueso_o_somero | `pct_grueso_o_somero >= 50`. El corte se eligió por validación cruzada contra el SIAP (maíz: 33 de 34 pliegues), pero **no mejoró la predicción fuera de muestra**: es informativo, no modifica la probabilidad del modelo |
+| fuente | Fuentes utilizadas |
+
+SoilGrids e INIFAP se evaluaron y se excluyeron: la capacidad de campo de SoilGrids no varía con la textura (ADT invertida respecto a FAO 56 y al laboratorio de INEGI) y los valores de INIFAP no son físicamente interpretables con las unidades disponibles.
